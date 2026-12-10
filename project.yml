@@ -12,9 +12,6 @@ packages:
   MLXSwiftLM:
     url: https://github.com/ml-explore/mlx-swift-lm
     exactVersion: "3.33.0"
-  SwiftHuggingFace:
-    url: https://github.com/huggingface/swift-huggingface
-    from: "0.9.0"
 targets:
   LAMQChat:
     type: application
@@ -30,10 +27,6 @@ targets:
         product: MLXLLM
       - package: MLXSwiftLM
         product: MLXLMCommon
-      - package: MLXSwiftLM
-        product: MLXHuggingFace
-      - package: SwiftHuggingFace
-        product: HuggingFace
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: jp.mango.lamqchat
