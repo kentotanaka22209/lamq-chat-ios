@@ -1,1 +1,4 @@
-Ki54Y29kZXByb2oKYnVpbGQvCmRpc3QvCi5EU19TdG9yZQo=
+*.xcodeproj
+build/
+dist/
+.DS_Store
