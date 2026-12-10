@@ -1,22 +1,44 @@
 import SwiftUI
 
-/// モデル未ダウンロード時に表示するダウンロード画面
+/// 選択中のモデルが未ダウンロードのときに表示するダウンロード画面
 struct DownloadView: View {
     @ObservedObject var modelStore: ModelStore
+    @Binding var selectedModel: ModelKind
+
+    private var currentStatus: ModelStore.ModelStatus {
+        modelStore.status(for: selectedModel)
+    }
+
+    private var otherModels: [ModelKind] {
+        ModelKind.allCases.filter { $0 != selectedModel }
+    }
 
     var body: some View {
         VStack(spacing: 24) {
+            Picker("モデル", selection: $selectedModel) {
+                ForEach(ModelKind.allCases) { kind in
+                    Text(kind.displayName).tag(kind)
+                }
+            }
+            .pickerStyle(.segmented)
+
             Spacer()
 
             Image(systemName: "arrow.down.circle")
                 .font(.system(size: 56))
                 .foregroundStyle(Color.accentColor)
 
-            Text("LAMQ Chat")
-                .font(.largeTitle)
-                .fontWeight(.bold)
+            VStack(spacing: 6) {
+                Text("LAMQ Chat")
+                    .font(.largeTitle)
+                    .fontWeight(.bold)
 
-            Text("Inkling-2-Mini（26.4B MoE）を端末上で動かします。モデルのダウンロードに約9.5GB必要です。Wi-Fi推奨。")
+                Text(selectedModel.subtitle)
+                    .font(.headline)
+                    .foregroundStyle(.primary)
+            }
+
+            Text(selectedModel.downloadDescription)
                 .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
@@ -26,16 +48,18 @@ struct DownloadView: View {
                 .padding(.top, 8)
 
             Spacer()
+
+            otherModelsSection
         }
         .padding(24)
     }
 
     @ViewBuilder
     private var statusSection: some View {
-        switch modelStore.state {
+        switch currentStatus.state {
         case .notDownloaded:
             Button {
-                modelStore.startDownload()
+                modelStore.startDownload(for: selectedModel)
             } label: {
                 Text("モデルをダウンロード")
                     .frame(maxWidth: .infinity)
@@ -53,8 +77,8 @@ struct DownloadView: View {
                         .font(.headline)
                         .monospacedDigit()
                     Spacer()
-                    if modelStore.totalBytes > 0 {
-                        Text("\(formatMB(modelStore.downloadedBytes)) / \(formatMB(modelStore.totalBytes))")
+                    if currentStatus.totalBytes > 0 {
+                        Text("\(formatMB(currentStatus.downloadedBytes)) / \(formatMB(currentStatus.totalBytes))")
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
                             .monospacedDigit()
@@ -65,8 +89,8 @@ struct DownloadView: View {
                     }
                 }
 
-                if !modelStore.currentFileName.isEmpty {
-                    Text(modelStore.currentFileName)
+                if !currentStatus.currentFileName.isEmpty {
+                    Text(currentStatus.currentFileName)
                         .font(.caption)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
@@ -99,7 +123,7 @@ struct DownloadView: View {
                 .clipShape(RoundedRectangle(cornerRadius: 10))
 
                 Button {
-                    modelStore.startDownload()
+                    modelStore.startDownload(for: selectedModel)
                 } label: {
                     Text("再試行")
                         .frame(maxWidth: .infinity)
@@ -115,6 +139,55 @@ struct DownloadView: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
+        }
+    }
+
+    /// 他のモデルの状態を小さく表示し、切り替えられるセクション
+    private var otherModelsSection: some View {
+        VStack(spacing: 8) {
+            ForEach(otherModels) { other in
+                let otherState = modelStore.state(for: other)
+                HStack(spacing: 12) {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(other.subtitle)
+                            .font(.caption)
+                            .fontWeight(.medium)
+                            .foregroundStyle(.primary)
+
+                        Text(shortStatusText(for: otherState))
+                            .font(.caption2)
+                            .foregroundStyle(otherState == .ready ? Color.green : Color.secondary)
+                    }
+
+                    Spacer()
+
+                    Button("切り替え") {
+                        selectedModel = other
+                    }
+                    .font(.caption)
+                    .buttonStyle(.bordered)
+                    .controlSize(.small)
+                }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 10)
+                .background(Color(.secondarySystemBackground))
+                .clipShape(RoundedRectangle(cornerRadius: 12))
+            }
+        }
+    }
+
+    private func shortStatusText(for state: ModelStore.State) -> String {
+        switch state {
+        case .notDownloaded:
+            return "未ダウンロード"
+        case .downloading(let progress):
+            return String(format: "ダウンロード中 %.0f%%", progress * 100)
+        case .verifying:
+            return "検証中…"
+        case .ready:
+            return "ダウンロード済み（すぐに使えます）"
+        case .failed:
+            return "ダウンロード失敗"
         }
     }
 
