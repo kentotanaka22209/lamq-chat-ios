@@ -1,1 +1,180 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IFhDVGVzdAppbXBvcnQgTG9va0F0TXlRdWFudElua2xpbmcKCmZpbmFsIGNsYXNzIFNwbGl0UnVudGltZVRlc3RzOiBYQ1Rlc3RDYXNlIHsKICAgIGZ1bmMgdGVzdENvbmZpZ0RlY29kaW5nKCkgdGhyb3dzIHsKICAgICAgICBsZXQganNvbiA9ICIiIgogICAgICAgIHsKICAgICAgICAgICJ0ZXh0X2NvbmZpZyI6IHsKICAgICAgICAgICAgImhpZGRlbl9zaXplIjogMjMwNCwKICAgICAgICAgICAgIm51bV9oaWRkZW5fbGF5ZXJzIjogMjQsCiAgICAgICAgICAgICJ2b2NhYl9zaXplIjogMjAwMDY0LAogICAgICAgICAgICAidW5wYWRkZWRfdm9jYWJfc2l6ZSI6IDIwMDA1OCwKICAgICAgICAgICAgIm51bV9hdHRlbnRpb25faGVhZHMiOiAxOCwKICAgICAgICAgICAgIm51bV9rZXlfdmFsdWVfaGVhZHMiOiAyLAogICAgICAgICAgICAiaGVhZF9kaW0iOiAyNTYsCiAgICAgICAgICAgICJkX3JlbCI6IDY0LAogICAgICAgICAgICAicmVsX2V4dGVudCI6IDQwOTYsCiAgICAgICAgICAgICJsb2dfc2NhbGluZ19uX2Zsb29yIjogMTI4LAogICAgICAgICAgICAibG9nX3NjYWxpbmdfYWxwaGEiOiAwLjEsCiAgICAgICAgICAgICJybXNfbm9ybV9lcHMiOiAxZS02LAogICAgICAgICAgICAicWtfbDJfY2xpcF90aHJlc2hvbGQiOiAxMDAuMCwKICAgICAgICAgICAgInJlbF9sMl9jbGlwX3RocmVzaG9sZCI6IDEwMC4wLAogICAgICAgICAgICAibG9jYWxfbGF5ZXJfaWRzIjogWzAsIDEsIDJdLAogICAgICAgICAgICAic2NvbnZfa2VybmVsX3NpemUiOiA0LAogICAgICAgICAgICAiZmluYWxfbG9naXRfc29mdGNhcHBpbmciOiAzMC4wLAogICAgICAgICAgICAic2xpZGluZ193aW5kb3dfc2l6ZSI6IDQwOTYsCiAgICAgICAgICAgICJuX2xheWVyc19wZXJfYXR0bl9yZXNfYmxvY2siOiAzLAogICAgICAgICAgICAibl9yb3V0ZWRfZXhwZXJ0cyI6IDEyOCwKICAgICAgICAgICAgIm51bV9leHBlcnRzX3Blcl90b2siOiA4LAogICAgICAgICAgICAiaW50ZXJtZWRpYXRlX3NpemUiOiA3NjgsCiAgICAgICAgICAgICJtbHBfZ2F0ZV9zb2Z0Y2FwIjogMzAuMCwKICAgICAgICAgICAgIm1scF91cF9zb2Z0Y2FwIjogMzAuMCwKICAgICAgICAgICAgInJvdXRlX3NjYWxlIjogMS4wLAogICAgICAgICAgICAibG9vcF9jb25maWciOiB7CiAgICAgICAgICAgICAgImNvcmVfc3RhcnQiOiA2LAogICAgICAgICAgICAgICJjb3JlX2VuZCI6IDE4LAogICAgICAgICAgICAgICJudW1fcGFzc2VzIjogMywKICAgICAgICAgICAgICAiZ2F0ZV9yYW5rIjogNjQKICAgICAgICAgICAgfQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgICAiIiIKICAgICAgICBsZXQgY2ZnID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKElua2xpbmcyQ29uZmlnLnNlbGYsIGZyb206IERhdGEoanNvbi51dGY4KSkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChjZmcuaGlkZGVuU2l6ZSwgMjMwNCkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChjZmcubnVtSGlkZGVuTGF5ZXJzLCAyNCkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChjZmcudG90YWxWaXNpdHMsIDQ4KQogICAgICAgIFhDVEFzc2VydEVxdWFsKGNmZy51bnBhZGRlZFZvY2FiU2l6ZSwgMjAwMDU4KQogICAgICAgIFhDVEFzc2VydEVxdWFsKGNmZy5sb29wU3RhcnQsIDYpCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoY2ZnLmxvb3BFbmQsIDE4KQogICAgICAgIFhDVEFzc2VydEVxdWFsKGNmZy5sb29wUGFzc2VzLCAzKQogICAgfQoKICAgIGZ1bmMgdGVzdFNwbGl0TWFuaWZlc3RWMkRlY29kaW5nKCkgdGhyb3dzIHsKICAgICAgICBsZXQganNvbiA9ICIiIgogICAgICAgIHsKICAgICAgICAgICJmb3JtYXQiOiAiaW5rbGluZzItc3BsaXQtdjIiLAogICAgICAgICAgImNhY2hlX2J5dGVzIjogMjU2MDAwMDAwLAogICAgICAgICAgImtlcHRfZXhwZXJ0cyI6IDEwNTksCiAgICAgICAgICAia2VwdF9ieXRlcyI6IDI1OTkwMDAwMDAsCiAgICAgICAgICAiY29sZF9leHBlcnRzIjogMjAxMywKICAgICAgICAgICJjb2xkX2J5dGVzIjogNTM1MzAwMDAwMCwKICAgICAgICAgICJwYWdlIjogMTYzODQsCiAgICAgICAgICAiZW1iZWQiOiB7CiAgICAgICAgICAgICJmaWxlIjogImVtYmVkX2ludDguYmluIiwKICAgICAgICAgICAgInJvd3MiOiAyMDAwNTgsCiAgICAgICAgICAgICJkaW0iOiAyMzA0LAogICAgICAgICAgICAic2NhbGVzX29mZnNldCI6IDQ2MDkzMzYzMgogICAgICAgICAgfSwKICAgICAgICAgICJsMTgiOiB7CiAgICAgICAgICAgICJsYXllcl9pZHgiOiAxOCwKICAgICAgICAgICAgImZsYXNoX2ZpbGUiOiAibDE4X21lbW9yeV9mbGFzaC5iaW4iLAogICAgICAgICAgICAicmFtX2ZpbGUiOiAibDE4X21lbW9yeV9yYW0uc2FmZXRlbnNvcnMiLAogICAgICAgICAgICAic3BlY2lhbF9pZHMiOiBbMTk5OTk4LCAyMDAwMDAsIDIwMDAwMV0sCiAgICAgICAgICAgICJwa20iOiB7CiAgICAgICAgICAgICAgInN1Yl9rIjogMTAyNCwKICAgICAgICAgICAgICAibl9oZWFkcyI6IDQsCiAgICAgICAgICAgICAgImtleV9kaW0iOiA2NCwKICAgICAgICAgICAgICAidG9wX2siOiAxNiwKICAgICAgICAgICAgICAiZW1iX2RpbSI6IDI1NiwKICAgICAgICAgICAgICAic2lsZW5jZV9tYXJnaW4iOiAwLjE1LAogICAgICAgICAgICAgICJvZmZzZXQiOiAwLAogICAgICAgICAgICAgICJwYWNrZWRfYnl0ZXMiOiAxMzQyMTc3MjgsCiAgICAgICAgICAgICAgInNjYWxlX2J5dGVzIjogMjA5NzE1MiwKICAgICAgICAgICAgICAibnVtX3Jvd3MiOiAxMDQ4NTc2CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgICJ0cmVlIjogewogICAgICAgICAgICAgICJyYW5rIjogMTYsCiAgICAgICAgICAgICAgInJvdXRlX2RpbSI6IDY0LAogICAgICAgICAgICAgICJzaWxlbmNlX21hcmdpbiI6IDAuMTIsCiAgICAgICAgICAgICAgInRyZWVzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAibnVtX25vZGVzIjogNDU0NSwKICAgICAgICAgICAgICAgICAgIm51bV9sZWF2ZXMiOiAyMjczLAogICAgICAgICAgICAgICAgICAibWF4X2RlcHRoIjogMjAsCiAgICAgICAgICAgICAgICAgICJvZmZzZXQiOiAxMzYzMTQ4ODAsCiAgICAgICAgICAgICAgICAgICJwYWNrZWRfYnl0ZXMiOiA4NjQxOTQ1NiwKICAgICAgICAgICAgICAgICAgInNjYWxlX2J5dGVzIjogMTQ5OTg4CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9CiAgICAgICAgICB9LAogICAgICAgICAgImxheWVycyI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJjb2xkX2ZpbGUiOiAibGF5ZXJfMDBfY29sZC5iaW4iLAogICAgICAgICAgICAgICJleHBlcnRzIjogWwogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAia2VwdCI6IHRydWUsCiAgICAgICAgICAgICAgICAgICJndSI6IHsgImZpZCI6IDEsICJsb2MiOiAwIH0sCiAgICAgICAgICAgICAgICAgICJkbiI6IHsgImZpZCI6IDIsICJsb2MiOiAwIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICJrZXB0IjogZmFsc2UsCiAgICAgICAgICAgICAgICAgICJndSI6IHsgImZpZCI6IDEsICJjb2RlcyI6IDEwMjQsICJzY2FsZXMiOiA2NCB9LAogICAgICAgICAgICAgICAgICAiZG4iOiB7ICJmaWQiOiAyLCAiY29kZXMiOiAxMDI0LCAic2NhbGVzIjogNjQgfSwKICAgICAgICAgICAgICAgICAgIm9mZiI6IDAsCiAgICAgICAgICAgICAgICAgICJsZW4iOiAyMTc2CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgXQogICAgICAgICAgICB9CiAgICAgICAgICBdCiAgICAgICAgfQogICAgICAgICIiIgogICAgICAgIGxldCBtID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKElua2xpbmdTcGxpdE1hbmlmZXN0LnNlbGYsIGZyb206IERhdGEoanNvbi51dGY4KSkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChtLmtlcHRfZXhwZXJ0cywgMTA1OSkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChtLmNvbGRfZXhwZXJ0cywgMjAxMykKICAgICAgICBYQ1RBc3NlcnRFcXVhbChtLnBhZ2UsIDE2Mzg0KQogICAgICAgIFhDVEFzc2VydEVxdWFsKG0ubDE4Py5sYXllcl9pZHgsIDE4KQogICAgICAgIFhDVEFzc2VydEVxdWFsKG0ubDE4Py5wa20ubnVtX3Jvd3MsIDFfMDQ4XzU3NikKICAgICAgICBYQ1RBc3NlcnRFcXVhbChtLmwxOD8udHJlZS50cmVlcy5maXJzdD8ubnVtX2xlYXZlcywgMjI3MykKICAgICAgICBYQ1RBc3NlcnRFcXVhbChtLmxheWVycy5jb3VudCwgMSkKICAgICAgICBYQ1RBc3NlcnRUcnVlKG0ubGF5ZXJzWzBdLmV4cGVydHNbMF0ua2VwdCkKICAgICAgICBYQ1RBc3NlcnRGYWxzZShtLmxheWVyc1swXS5leHBlcnRzWzFdLmtlcHQpCiAgICAgICAgWENUQXNzZXJ0TmlsKG0uZHVhbF9yb3V0ZXJzKQogICAgfQoKICAgIGZ1bmMgdGVzdER1YWxSb3V0ZXJzTWFuaWZlc3RBbmRNb2RlRGV0ZWN0aW9uKCkgdGhyb3dzIHsKICAgICAgICBsZXQgZHJKU09OID0gIiIiCiAgICAgICAgewogICAgICAgICAgImVmZm9ydDBfZmlsZSI6ICJyb3V0ZXJzX2VmZm9ydDAuc2FmZXRlbnNvcnMiLAogICAgICAgICAgImhlX2ZpbGUiOiAic3RlZXJpbmcuc2FmZXRlbnNvcnMiLAogICAgICAgICAgImVmZm9ydDBfbWFya2VyX2lkcyI6IFsyMDAwMDIsIDIwMDAwNCwgMzQxODIsIDI3OSwgMTU0NTU0LCAxNTA2MjgsIDI1LCAyMjAsIDE1LCAyMDAwMTBdLAogICAgICAgICAgImJ5cGFzc19sMThfb25fZWZmb3J0MCI6IHRydWUKICAgICAgICB9CiAgICAgICAgIiIiCiAgICAgICAgbGV0IGRyID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKElua2xpbmdTcGxpdE1hbmlmZXN0LkR1YWxSb3V0ZXJzLnNlbGYsIGZyb206IERhdGEoZHJKU09OLnV0ZjgpKQogICAgICAgIFhDVEFzc2VydEVxdWFsKGRyLmVmZm9ydDBfZmlsZSwgInJvdXRlcnNfZWZmb3J0MC5zYWZldGVuc29ycyIpCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoZHIuaGVfZmlsZSwgInN0ZWVyaW5nLnNhZmV0ZW5zb3JzIikKICAgICAgICBYQ1RBc3NlcnRFcXVhbChkci5ieXBhc3NfbDE4X29uX2VmZm9ydDAsIHRydWUpCgogICAgICAgIGxldCBtID0gSW5rbGluZ1NwbGl0U3RvcmUuZGVmYXVsdEVmZm9ydDBNYXJrZXJJZHMKICAgICAgICBsZXQgcEVmZm9ydDAgPSBtICsgWzIwMDAwMCwgMjAwMDA0LCA0MiwgMjAwMDEwXQogICAgICAgIGxldCBwU3lzRWZmb3J0MCA9IFsyMDAwMDIsIDIwMDAwNCwgOTksIDIwMDAxMF0gKyBtICsgWzIwMDAwMCwgMjAwMDA0LCA0MiwgMjAwMDEwXQogICAgICAgIGxldCBwSGlnaCA9IEFycmF5KG0uZHJvcExhc3QoKSkgKyBbMTMsIDI0LCAyMDAwMTAsIDIwMDAwMCwgMjAwMDA0LCA0MiwgMjAwMDEwXQogICAgICAgIGxldCBwU3Bvb2YgPSBBcnJheShtLmRyb3BMYXN0KCkpICsgWzEzLCAyNCwgMjAwMDEwLCAyMDAwMDAsIDIwMDAwNF0gKyBtICsgWzIwMDAxMF0KCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoSW5rbGluZ1NwbGl0U3RvcmUuZGV0ZWN0Um91dGVyTW9kZShwcm9tcHRJZHM6IHBFZmZvcnQwLCBkdWFsUm91dGVyczogZHIpLCAuZWZmb3J0MCkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChJbmtsaW5nU3BsaXRTdG9yZS5kZXRlY3RSb3V0ZXJNb2RlKHByb21wdElkczogcFN5c0VmZm9ydDAsIGR1YWxSb3V0ZXJzOiBkciksIC5lZmZvcnQwKQogICAgICAgIFhDVEFzc2VydEVxdWFsKElua2xpbmdTcGxpdFN0b3JlLmRldGVjdFJvdXRlck1vZGUocHJvbXB0SWRzOiBwSGlnaCwgZHVhbFJvdXRlcnM6IGRyKSwgLmhpZ2hFZmZvcnQpCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoSW5rbGluZ1NwbGl0U3RvcmUuZGV0ZWN0Um91dGVyTW9kZShwcm9tcHRJZHM6IHBTcG9vZiwgZHVhbFJvdXRlcnM6IGRyKSwgLmhpZ2hFZmZvcnQpCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoSW5rbGluZ1NwbGl0U3RvcmUuZGV0ZWN0Um91dGVyTW9kZShwcm9tcHRJZHM6IHBFZmZvcnQwLCBkdWFsUm91dGVyczogZHIsIG92ZXJyaWRlOiAuaGlnaEVmZm9ydCksIC5oaWdoRWZmb3J0KQogICAgICAgIFhDVEFzc2VydEVxdWFsKElua2xpbmdTcGxpdFN0b3JlLmRldGVjdFJvdXRlck1vZGUocHJvbXB0SWRzOiBwSGlnaCwgZHVhbFJvdXRlcnM6IGRyLCBvdmVycmlkZTogLmVmZm9ydDApLCAuZWZmb3J0MCkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChJbmtsaW5nU3BsaXRTdG9yZS5kZXRlY3RSb3V0ZXJNb2RlKHByb21wdElkczogcEVmZm9ydDAsIGR1YWxSb3V0ZXJzOiBuaWwpLCAuaGlnaEVmZm9ydCkKICAgIH0KCiAgICBmdW5jIHRlc3RTdGF0c1N1YnRyYWN0aW9uQW5kTWVtb3J5SGVscGVyKCkgewogICAgICAgIGxldCBhID0gSW5rbGluZ1NwbGl0U3RvcmUuU3RhdHMoY2FsbHM6IDEwMCwga2VwdDogOTAsIGNhY2hlZDogNSwgcmVhZHM6IDUsIGJ5dGVzUmVhZDogMTBfMDAwLCByZWFkU2Vjb25kczogMC41LCBtb2VDYWxsczogNDgsIGwxOENhbGxzOiAxMCwgbDE4Qnl0ZXNSZWFkOiA4MDAwLCBsMThTZWNvbmRzOiAwLjAyKQogICAgICAgIGxldCBiID0gSW5rbGluZ1NwbGl0U3RvcmUuU3RhdHMoY2FsbHM6IDQwLCBrZXB0OiAzNSwgY2FjaGVkOiAyLCByZWFkczogMywgYnl0ZXNSZWFkOiA2XzAwMCwgcmVhZFNlY29uZHM6IDAuMywgbW9lQ2FsbHM6IDE2LCBsMThDYWxsczogNCwgbDE4Qnl0ZXNSZWFkOiAzMjAwLCBsMThTZWNvbmRzOiAwLjAxKQogICAgICAgIGxldCBkID0gYSAtIGIKICAgICAgICBYQ1RBc3NlcnRFcXVhbChkLmNhbGxzLCA2MCkKICAgICAgICBYQ1RBc3NlcnRFcXVhbChkLmtlcHQsIDU1KQogICAgICAgIFhDVEFzc2VydEVxdWFsKGQuY2FjaGVkLCAzKQogICAgICAgIFhDVEFzc2VydEVxdWFsKGQucmVhZHMsIDIpCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoZC5ieXRlc1JlYWQsIDRfMDAwKQogICAgICAgIFhDVEFzc2VydEVxdWFsKGQubDE4Q2FsbHMsIDYpCiAgICAgICAgbGV0IG1lbSA9IElua2xpbmdNZW1vcnlJbmZvLmZvb3RwcmludEdCKCkKICAgICAgICBYQ1RBc3NlcnRHcmVhdGVyVGhhbihtZW0uY3VycmVudCwgMCkKICAgICAgICBYQ1RBc3NlcnRHcmVhdGVyVGhhbk9yRXF1YWwobWVtLnBlYWssIG1lbS5jdXJyZW50KQogICAgfQp9Cg==
+import Foundation
+import XCTest
+import LookAtMyQuantInkling
+
+final class SplitRuntimeTests: XCTestCase {
+    func testConfigDecoding() throws {
+        let json = """
+        {
+          "text_config": {
+            "hidden_size": 2304,
+            "num_hidden_layers": 24,
+            "vocab_size": 200064,
+            "unpadded_vocab_size": 200058,
+            "num_attention_heads": 18,
+            "num_key_value_heads": 2,
+            "head_dim": 256,
+            "d_rel": 64,
+            "rel_extent": 4096,
+            "log_scaling_n_floor": 128,
+            "log_scaling_alpha": 0.1,
+            "rms_norm_eps": 1e-6,
+            "qk_l2_clip_threshold": 100.0,
+            "rel_l2_clip_threshold": 100.0,
+            "local_layer_ids": [0, 1, 2],
+            "sconv_kernel_size": 4,
+            "final_logit_softcapping": 30.0,
+            "sliding_window_size": 4096,
+            "n_layers_per_attn_res_block": 3,
+            "n_routed_experts": 128,
+            "num_experts_per_tok": 8,
+            "intermediate_size": 768,
+            "mlp_gate_softcap": 30.0,
+            "mlp_up_softcap": 30.0,
+            "route_scale": 1.0,
+            "loop_config": {
+              "core_start": 6,
+              "core_end": 18,
+              "num_passes": 3,
+              "gate_rank": 64
+            }
+          }
+        }
+        """
+        let cfg = try JSONDecoder().decode(Inkling2Config.self, from: Data(json.utf8))
+        XCTAssertEqual(cfg.hiddenSize, 2304)
+        XCTAssertEqual(cfg.numHiddenLayers, 24)
+        XCTAssertEqual(cfg.totalVisits, 48)
+        XCTAssertEqual(cfg.unpaddedVocabSize, 200058)
+        XCTAssertEqual(cfg.loopStart, 6)
+        XCTAssertEqual(cfg.loopEnd, 18)
+        XCTAssertEqual(cfg.loopPasses, 3)
+    }
+
+    func testSplitManifestV2Decoding() throws {
+        let json = """
+        {
+          "format": "inkling2-split-v2",
+          "cache_bytes": 256000000,
+          "kept_experts": 1059,
+          "kept_bytes": 2599000000,
+          "cold_experts": 2013,
+          "cold_bytes": 5353000000,
+          "page": 16384,
+          "embed": {
+            "file": "embed_int8.bin",
+            "rows": 200058,
+            "dim": 2304,
+            "scales_offset": 460933632
+          },
+          "l18": {
+            "layer_idx": 18,
+            "flash_file": "l18_memory_flash.bin",
+            "ram_file": "l18_memory_ram.safetensors",
+            "special_ids": [199998, 200000, 200001],
+            "pkm": {
+              "sub_k": 1024,
+              "n_heads": 4,
+              "key_dim": 64,
+              "top_k": 16,
+              "emb_dim": 256,
+              "silence_margin": 0.15,
+              "offset": 0,
+              "packed_bytes": 134217728,
+              "scale_bytes": 2097152,
+              "num_rows": 1048576
+            },
+            "tree": {
+              "rank": 16,
+              "route_dim": 64,
+              "silence_margin": 0.12,
+              "trees": [
+                {
+                  "num_nodes": 4545,
+                  "num_leaves": 2273,
+                  "max_depth": 20,
+                  "offset": 136314880,
+                  "packed_bytes": 86419456,
+                  "scale_bytes": 149988
+                }
+              ]
+            }
+          },
+          "layers": [
+            {
+              "cold_file": "layer_00_cold.bin",
+              "experts": [
+                {
+                  "kept": true,
+                  "gu": { "fid": 1, "loc": 0 },
+                  "dn": { "fid": 2, "loc": 0 }
+                },
+                {
+                  "kept": false,
+                  "gu": { "fid": 1, "codes": 1024, "scales": 64 },
+                  "dn": { "fid": 2, "codes": 1024, "scales": 64 },
+                  "off": 0,
+                  "len": 2176
+                }
+              ]
+            }
+          ]
+        }
+        """
+        let m = try JSONDecoder().decode(InklingSplitManifest.self, from: Data(json.utf8))
+        XCTAssertEqual(m.kept_experts, 1059)
+        XCTAssertEqual(m.cold_experts, 2013)
+        XCTAssertEqual(m.page, 16384)
+        XCTAssertEqual(m.l18?.layer_idx, 18)
+        XCTAssertEqual(m.l18?.pkm.num_rows, 1_048_576)
+        XCTAssertEqual(m.l18?.tree.trees.first?.num_leaves, 2273)
+        XCTAssertEqual(m.layers.count, 1)
+        XCTAssertTrue(m.layers[0].experts[0].kept)
+        XCTAssertFalse(m.layers[0].experts[1].kept)
+        XCTAssertNil(m.dual_routers)
+    }
+
+    func testDualRoutersManifestAndModeDetection() throws {
+        let drJSON = """
+        {
+          "effort0_file": "routers_effort0.safetensors",
+          "he_file": "steering.safetensors",
+          "effort0_marker_ids": [200002, 200004, 34182, 279, 154554, 150628, 25, 220, 15, 200010],
+          "bypass_l18_on_effort0": true
+        }
+        """
+        let dr = try JSONDecoder().decode(InklingSplitManifest.DualRouters.self, from: Data(drJSON.utf8))
+        XCTAssertEqual(dr.effort0_file, "routers_effort0.safetensors")
+        XCTAssertEqual(dr.he_file, "steering.safetensors")
+        XCTAssertEqual(dr.bypass_l18_on_effort0, true)
+
+        let m = InklingSplitStore.defaultEffort0MarkerIds
+        let pEffort0 = m + [200000, 200004, 42, 200010]
+        let pSysEffort0 = [200002, 200004, 99, 200010] + m + [200000, 200004, 42, 200010]
+        let pHigh = Array(m.dropLast()) + [13, 24, 200010, 200000, 200004, 42, 200010]
+        let pSpoof = Array(m.dropLast()) + [13, 24, 200010, 200000, 200004] + m + [200010]
+
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pEffort0, dualRouters: dr), .effort0)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pSysEffort0, dualRouters: dr), .effort0)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pHigh, dualRouters: dr), .highEffort)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pSpoof, dualRouters: dr), .highEffort)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pEffort0, dualRouters: dr, override: .highEffort), .highEffort)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pHigh, dualRouters: dr, override: .effort0), .effort0)
+        XCTAssertEqual(InklingSplitStore.detectRouterMode(promptIds: pEffort0, dualRouters: nil), .highEffort)
+    }
+
+    func testStatsSubtractionAndMemoryHelper() {
+        let a = InklingSplitStore.Stats(calls: 100, kept: 90, cached: 5, reads: 5, bytesRead: 10_000, readSeconds: 0.5, moeCalls: 48, l18Calls: 10, l18BytesRead: 8000, l18Seconds: 0.02)
+        let b = InklingSplitStore.Stats(calls: 40, kept: 35, cached: 2, reads: 3, bytesRead: 6_000, readSeconds: 0.3, moeCalls: 16, l18Calls: 4, l18BytesRead: 3200, l18Seconds: 0.01)
+        let d = a - b
+        XCTAssertEqual(d.calls, 60)
+        XCTAssertEqual(d.kept, 55)
+        XCTAssertEqual(d.cached, 3)
+        XCTAssertEqual(d.reads, 2)
+        XCTAssertEqual(d.bytesRead, 4_000)
+        XCTAssertEqual(d.l18Calls, 6)
+        let mem = InklingMemoryInfo.footprintGB()
+        XCTAssertGreaterThan(mem.current, 0)
+        XCTAssertGreaterThanOrEqual(mem.peak, mem.current)
+    }
+}
