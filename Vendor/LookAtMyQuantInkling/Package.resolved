@@ -1,1 +1,24 @@
-ewogICJvcmlnaW5IYXNoIiA6ICIxZDQ3NTlmYjk0MjUzM2E0Y2E0ZTVkNjUwYzJkMGFmOWZlZmFhNjI4NWEwZDY4OWY4OTI0M2YwODYyMWQwOGFiIiwKICAicGlucyIgOiBbCiAgICB7CiAgICAgICJpZGVudGl0eSIgOiAibWx4LXN3aWZ0IiwKICAgICAgImtpbmQiIDogInJlbW90ZVNvdXJjZUNvbnRyb2wiLAogICAgICAibG9jYXRpb24iIDogImh0dHBzOi8vZ2l0aHViLmNvbS9tbC1leHBsb3JlL21seC1zd2lmdCIsCiAgICAgICJzdGF0ZSIgOiB7CiAgICAgICAgInJldmlzaW9uIiA6ICI3ZWRlNGZkNmQwNWY2MzMwNWMxYzBlYmY0ZjhjMTkwOWE2MzdjNTc0IiwKICAgICAgICAidmVyc2lvbiIgOiAiMC4zMy4wIgogICAgICB9CiAgICB9LAogICAgewogICAgICAiaWRlbnRpdHkiIDogInN3aWZ0LW51bWVyaWNzIiwKICAgICAgImtpbmQiIDogInJlbW90ZVNvdXJjZUNvbnRyb2wiLAogICAgICAibG9jYXRpb24iIDogImh0dHBzOi8vZ2l0aHViLmNvbS9hcHBsZS9zd2lmdC1udW1lcmljcyIsCiAgICAgICJzdGF0ZSIgOiB7CiAgICAgICAgInJldmlzaW9uIiA6ICIwYzAyOTBmZjZiMjQ5NDJkYWRiODNhOTI5ZmZhYWExNDgxZGYwNGEyIiwKICAgICAgICAidmVyc2lvbiIgOiAiMS4xLjEiCiAgICAgIH0KICAgIH0KICBdLAogICJ2ZXJzaW9uIiA6IDMKfQo=
+{
+  "originHash" : "1d4759fb942533a4ca4e5d650c2d0af9fefaa6285a0d689f89243f08621d08ab",
+  "pins" : [
+    {
+      "identity" : "mlx-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ml-explore/mlx-swift",
+      "state" : {
+        "revision" : "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574",
+        "version" : "0.33.0"
+      }
+    },
+    {
+      "identity" : "swift-numerics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-numerics",
+      "state" : {
+        "revision" : "0c0290ff6b24942dadb83a929ffaaa1481df04a2",
+        "version" : "1.1.1"
+      }
+    }
+  ],
+  "version" : 3
+}
