@@ -1,7 +1,7 @@
 import Combine
 import Foundation
 
-/// モデルファイルのダウンロードとローカル保存状態を管理するストア
+/// モデルファイルのダウンロードとローカル保存状態をモデルごとに管理するストア
 @MainActor
 final class ModelStore: ObservableObject {
     /// モデルの準備状態
@@ -13,41 +13,82 @@ final class ModelStore: ObservableObject {
         case failed(String)
     }
 
-    @Published var state: State = .notDownloaded
-    /// ダウンロード済みの総バイト数
-    @Published var downloadedBytes: Int64 = 0
-    /// 全モデルファイルの総バイト数
-    @Published var totalBytes: Int64 = 0
-    /// ダウンロード完了後のモデル格納ディレクトリ
-    @Published var modelDirectory: URL?
-    /// 現在ダウンロード中のファイル名
-    @Published var currentFileName: String = ""
-
-    private static let apiURLString =
-        "https://huggingface.co/api/models/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB?blobs=true"
-    private static let resolveBaseURLString =
-        "https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB/resolve/main/"
-    private static let excludedFiles: Set<String> = [".gitattributes", "README.md"]
-
-    private var downloadTask: Task<Void, Never>?
-
-    init() {
-        checkExistingModel()
+    /// モデル単位のダウンロード・保存状態
+    struct ModelStatus: Equatable {
+        var state: State = .notDownloaded
+        /// ダウンロード済みの総バイト数
+        var downloadedBytes: Int64 = 0
+        /// 全モデルファイルの総バイト数
+        var totalBytes: Int64 = 0
+        /// ダウンロード完了後のモデル格納ディレクトリ
+        var modelDirectory: URL?
+        /// 現在ダウンロード中のファイル名
+        var currentFileName: String = ""
     }
 
-    /// 起動時に既存のモデルファイルを確認し、すべて揃っていれば `.ready` にする
-    func checkExistingModel() {
-        guard let paths = try? storagePaths() else {
-            state = .notDownloaded
-            modelDirectory = nil
+    @Published private(set) var statuses: [ModelKind: ModelStatus] = [:]
+
+    private static let excludedFiles: Set<String> = [".gitattributes", "README.md"]
+
+    private var downloadTasks: [ModelKind: Task<Void, Never>] = [:]
+    private var activeDownloadIDs: [ModelKind: UUID] = [:]
+
+    init() {
+        for kind in ModelKind.allCases {
+            statuses[kind] = ModelStatus()
+        }
+        migrateLegacyInklingIfNeeded()
+        checkExistingModels()
+    }
+
+    /// 指定モデルの現在状態を返す
+    func state(for kind: ModelKind) -> State {
+        statuses[kind]?.state ?? .notDownloaded
+    }
+
+    /// 指定モデルの詳細ステータスを返す
+    func status(for kind: ModelKind) -> ModelStatus {
+        statuses[kind] ?? ModelStatus()
+    }
+
+    /// 指定モデルの格納ディレクトリを返す（準備完了時のみ非 nil）
+    func modelDirectory(for kind: ModelKind) -> URL? {
+        statuses[kind]?.modelDirectory
+    }
+
+    /// 指定モデルのダウンロード済みバイト数を返す
+    func downloadedBytes(for kind: ModelKind) -> Int64 {
+        statuses[kind]?.downloadedBytes ?? 0
+    }
+
+    /// 指定モデルの総バイト数を返す
+    func totalBytes(for kind: ModelKind) -> Int64 {
+        statuses[kind]?.totalBytes ?? 0
+    }
+
+    /// 指定モデルで現在ダウンロード中のファイル名を返す
+    func currentFileName(for kind: ModelKind) -> String {
+        statuses[kind]?.currentFileName ?? ""
+    }
+
+    /// 全モデルのローカルファイルを確認し、揃っているモデルを `.ready` にする
+    func checkExistingModels() {
+        for kind in ModelKind.allCases {
+            checkExistingModel(for: kind)
+        }
+    }
+
+    /// 指定モデルの既存ファイルを確認し、すべて揃っていれば `.ready` にする
+    func checkExistingModel(for kind: ModelKind) {
+        guard let paths = try? storagePaths(for: kind) else {
+            statuses[kind] = ModelStatus()
             return
         }
 
         guard let manifestData = try? Data(contentsOf: paths.manifestURL),
               let entries = try? JSONDecoder().decode([ManifestEntry].self, from: manifestData),
               !entries.isEmpty else {
-            state = .notDownloaded
-            modelDirectory = nil
+            statuses[kind] = ModelStatus()
             return
         }
 
@@ -55,37 +96,43 @@ final class ModelStore: ObservableObject {
         for entry in entries {
             guard let destURL = try? destinationURL(for: entry.rfilename, in: paths.modelDir),
                   isFileComplete(entry: entry, at: destURL) else {
-                state = .notDownloaded
-                modelDirectory = nil
+                statuses[kind] = ModelStatus()
                 return
             }
         }
 
         let total = entries.reduce(Int64(0)) { $0 + $1.size }
-        totalBytes = total
-        downloadedBytes = total
-        modelDirectory = paths.modelDir
-        state = .ready
+        statuses[kind] = ModelStatus(
+            state: .ready,
+            downloadedBytes: total,
+            totalBytes: total,
+            modelDirectory: paths.modelDir,
+            currentFileName: ""
+        )
     }
 
-    /// モデルのダウンロードを開始する
-    func startDownload() {
-        if case .downloading = state { return }
-        if case .verifying = state { return }
+    /// 指定モデルのダウンロードを開始する
+    func startDownload(for kind: ModelKind) {
+        let currentState = state(for: kind)
+        if case .downloading = currentState { return }
+        if case .verifying = currentState { return }
 
-        downloadTask?.cancel()
-        downloadTask = Task { [weak self] in
-            await self?.performDownload()
+        downloadTasks[kind]?.cancel()
+        let downloadID = UUID()
+        activeDownloadIDs[kind] = downloadID
+        downloadTasks[kind] = Task { [weak self] in
+            await self?.performDownload(for: kind, downloadID: downloadID)
         }
     }
 
-    /// ローカルに保存されたモデルファイルとマニフェストを削除する
-    func deleteModel() {
-        downloadTask?.cancel()
-        downloadTask = nil
+    /// 指定モデルのローカルファイルとマニフェストを削除する
+    func deleteModel(_ kind: ModelKind) {
+        activeDownloadIDs[kind] = nil
+        downloadTasks[kind]?.cancel()
+        downloadTasks[kind] = nil
 
         do {
-            let paths = try storagePaths()
+            let paths = try storagePaths(for: kind)
             let fileManager = FileManager.default
             if fileManager.fileExists(atPath: paths.modelDir.path) {
                 try fileManager.removeItem(at: paths.modelDir)
@@ -93,33 +140,33 @@ final class ModelStore: ObservableObject {
             if fileManager.fileExists(atPath: paths.manifestURL.path) {
                 try fileManager.removeItem(at: paths.manifestURL)
             }
-            modelDirectory = nil
-            downloadedBytes = 0
-            totalBytes = 0
-            currentFileName = ""
-            state = .notDownloaded
+            statuses[kind] = ModelStatus()
         } catch {
-            state = .failed("モデルの削除に失敗しました: \(error.localizedDescription)")
+            updateStatus(for: kind) { status in
+                status.state = .failed("モデルの削除に失敗しました: \(error.localizedDescription)")
+            }
         }
     }
 
     // MARK: - ダウンロード処理
 
-    private func performDownload() async {
-        state = .downloading(0)
-        downloadedBytes = 0
-        totalBytes = 0
-        currentFileName = ""
-        modelDirectory = nil
+    private func performDownload(for kind: ModelKind, downloadID: UUID) async {
+        statuses[kind] = ModelStatus(
+            state: .downloading(0),
+            downloadedBytes: 0,
+            totalBytes: 0,
+            modelDirectory: nil,
+            currentFileName: ""
+        )
 
         do {
-            let paths = try storagePaths()
+            let paths = try storagePaths(for: kind)
             let fileManager = FileManager.default
             try fileManager.createDirectory(at: paths.modelDir, withIntermediateDirectories: true)
 
             // 1. Hugging Face API からファイル一覧とサイズを取得する
-            guard let apiURL = URL(string: Self.apiURLString),
-                  let resolveBaseURL = URL(string: Self.resolveBaseURLString) else {
+            guard let apiURL = URL(string: kind.apiURLString),
+                  let resolveBaseURL = URL(string: kind.resolveBaseURLString) else {
                 throw ModelStoreError.invalidURL
             }
 
@@ -143,7 +190,7 @@ final class ModelStore: ObservableObject {
             }
 
             let total = entries.reduce(Int64(0)) { $0 + $1.size }
-            totalBytes = total
+            updateStatus(for: kind) { $0.totalBytes = total }
 
             // 既にサイズ一致で存在するファイルのバイト数を先に集計する
             var completedBytes: Int64 = 0
@@ -158,13 +205,13 @@ final class ModelStore: ObservableObject {
                 }
             }
 
-            updateProgress(received: completedBytes, total: total)
+            updateProgress(for: kind, downloadID: downloadID, received: completedBytes, total: total)
 
             // 2. 不足ファイルを順番にダウンロードする
             for item in pendingEntries {
                 try Task.checkCancellation()
 
-                currentFileName = item.entry.rfilename
+                updateStatus(for: kind) { $0.currentFileName = item.entry.rfilename }
                 let fileURL = resolveBaseURL.appendingPathComponent(item.entry.rfilename)
                 let baseCompleted = completedBytes
                 let expectedFileSize = item.entry.size
@@ -173,7 +220,7 @@ final class ModelStore: ObservableObject {
                     let clampedWritten = expectedFileSize > 0 ? min(written, expectedFileSize) : written
                     let currentTotal = baseCompleted + clampedWritten
                     Task { @MainActor [weak self] in
-                        self?.updateProgress(received: currentTotal, total: total)
+                        self?.updateProgress(for: kind, downloadID: downloadID, received: currentTotal, total: total)
                     }
                 }
 
@@ -181,12 +228,14 @@ final class ModelStore: ObservableObject {
 
                 let actualSize = localFileSize(at: item.destinationURL) ?? expectedFileSize
                 completedBytes += expectedFileSize > 0 ? expectedFileSize : actualSize
-                updateProgress(received: completedBytes, total: total)
+                updateProgress(for: kind, downloadID: downloadID, received: completedBytes, total: total)
             }
 
             // 3. 全ファイルの存在とサイズを検証する
-            state = .verifying
-            currentFileName = ""
+            updateStatus(for: kind) { status in
+                status.state = .verifying
+                status.currentFileName = ""
+            }
 
             for entry in entries {
                 try Task.checkCancellation()
@@ -200,37 +249,113 @@ final class ModelStore: ObservableObject {
             let manifestData = try JSONEncoder().encode(entries)
             try manifestData.write(to: paths.manifestURL, options: .atomic)
 
-            downloadedBytes = total
-            modelDirectory = paths.modelDir
-            state = .ready
+            guard activeDownloadIDs[kind] == downloadID else { return }
+            statuses[kind] = ModelStatus(
+                state: .ready,
+                downloadedBytes: total,
+                totalBytes: total,
+                modelDirectory: paths.modelDir,
+                currentFileName: ""
+            )
+            downloadTasks[kind] = nil
+            activeDownloadIDs[kind] = nil
         } catch is CancellationError {
-            currentFileName = ""
-            state = .notDownloaded
+            guard activeDownloadIDs[kind] == downloadID else { return }
+            updateStatus(for: kind) { status in
+                status.currentFileName = ""
+                status.state = .notDownloaded
+            }
+            downloadTasks[kind] = nil
+            activeDownloadIDs[kind] = nil
         } catch let urlError as URLError where urlError.code == .cancelled {
-            currentFileName = ""
-            state = .notDownloaded
+            guard activeDownloadIDs[kind] == downloadID else { return }
+            updateStatus(for: kind) { status in
+                status.currentFileName = ""
+                status.state = .notDownloaded
+            }
+            downloadTasks[kind] = nil
+            activeDownloadIDs[kind] = nil
         } catch {
-            currentFileName = ""
-            state = .failed(error.localizedDescription)
+            guard activeDownloadIDs[kind] == downloadID else { return }
+            updateStatus(for: kind) { status in
+                status.currentFileName = ""
+                status.state = .failed(error.localizedDescription)
+            }
+            downloadTasks[kind] = nil
+            activeDownloadIDs[kind] = nil
         }
     }
 
-    private func updateProgress(received: Int64, total: Int64) {
+    private func updateStatus(for kind: ModelKind, mutate: (inout ModelStatus) -> Void) {
+        var current = statuses[kind] ?? ModelStatus()
+        mutate(&current)
+        statuses[kind] = current
+    }
+
+    private func updateProgress(for kind: ModelKind, downloadID: UUID, received: Int64, total: Int64) {
+        guard activeDownloadIDs[kind] == downloadID else { return }
         let clampedReceived = total > 0 ? min(received, total) : received
-        downloadedBytes = clampedReceived
         let fraction = total > 0 ? Double(clampedReceived) / Double(total) : 0
-        state = .downloading(min(max(fraction, 0), 1))
+        updateStatus(for: kind) { status in
+            status.downloadedBytes = clampedReceived
+            status.state = .downloading(min(max(fraction, 0), 1))
+        }
+    }
+
+    // MARK: - 旧保存先からの移行
+
+    /// 旧バージョンの保存先（Model 直下）に Inkling のファイルがある場合、Model/Inkling へ移動する
+    private func migrateLegacyInklingIfNeeded() {
+        do {
+            let paths = try storagePaths(for: .inkling)
+            let fileManager = FileManager.default
+            let modelsRootDir = paths.modelsRootDir
+            let legacyManifestURL = paths.baseDir.appendingPathComponent("manifest.json", isDirectory: false)
+
+            guard fileManager.fileExists(atPath: modelsRootDir.path) else {
+                return
+            }
+
+            let contents = try fileManager.contentsOfDirectory(
+                at: modelsRootDir,
+                includingPropertiesForKeys: nil,
+                options: []
+            )
+            let modelFolderNames = Set(ModelKind.allCases.map(\.folderName))
+            let legacyItems = contents.filter { !modelFolderNames.contains($0.lastPathComponent) }
+
+            if !legacyItems.isEmpty {
+                try fileManager.createDirectory(at: paths.modelDir, withIntermediateDirectories: true)
+                for item in legacyItems {
+                    let destination = paths.modelDir.appendingPathComponent(item.lastPathComponent)
+                    if !fileManager.fileExists(atPath: destination.path) {
+                        try? fileManager.moveItem(at: item, to: destination)
+                    }
+                }
+                if fileManager.fileExists(atPath: legacyManifestURL.path),
+                   !fileManager.fileExists(atPath: paths.manifestURL.path) {
+                    try? fileManager.moveItem(at: legacyManifestURL, to: paths.manifestURL)
+                }
+            } else if fileManager.fileExists(atPath: legacyManifestURL.path),
+                      fileManager.fileExists(atPath: paths.modelDir.path),
+                      !fileManager.fileExists(atPath: paths.manifestURL.path) {
+                try? fileManager.moveItem(at: legacyManifestURL, to: paths.manifestURL)
+            }
+        } catch {
+            // 移行に失敗しても起動を妨げない
+        }
     }
 
     // MARK: - ファイルシステム補助
 
     private struct StoragePaths {
         let baseDir: URL
+        let modelsRootDir: URL
         let modelDir: URL
         let manifestURL: URL
     }
 
-    private func storagePaths() throws -> StoragePaths {
+    private func storagePaths(for kind: ModelKind) throws -> StoragePaths {
         let appSupport = try FileManager.default.url(
             for: .applicationSupportDirectory,
             in: .userDomainMask,
@@ -238,9 +363,15 @@ final class ModelStore: ObservableObject {
             create: true
         )
         let baseDir = appSupport.appendingPathComponent("LAMQChat", isDirectory: true)
-        let modelDir = baseDir.appendingPathComponent("Model", isDirectory: true)
-        let manifestURL = baseDir.appendingPathComponent("manifest.json", isDirectory: false)
-        return StoragePaths(baseDir: baseDir, modelDir: modelDir, manifestURL: manifestURL)
+        let modelsRootDir = baseDir.appendingPathComponent("Model", isDirectory: true)
+        let modelDir = modelsRootDir.appendingPathComponent(kind.folderName, isDirectory: true)
+        let manifestURL = baseDir.appendingPathComponent("manifest-\(kind.rawValue).json", isDirectory: false)
+        return StoragePaths(
+            baseDir: baseDir,
+            modelsRootDir: modelsRootDir,
+            modelDir: modelDir,
+            manifestURL: manifestURL
+        )
     }
 
     private func destinationURL(for rfilename: String, in modelDir: URL) throws -> URL {
