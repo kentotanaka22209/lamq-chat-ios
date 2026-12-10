@@ -1,1 +1,76 @@
-IyBMb29rQXRNeVF1YW50IFN3aWZ0IFJ1bnRpbWUgKGlPUyAmIG1hY09TKQoKU3RhbmRhbG9uZSBTd2lmdCBQYWNrYWdlIChgTG9va0F0TXlRdWFudElua2xpbmdgKSBidWlsdCBvbiBbYG1seC1zd2lmdGBdKGh0dHBzOi8vZ2l0aHViLmNvbS9tbC1leHBsb3JlL21seC1zd2lmdCkgZm9yIHJ1bm5pbmcgYml0LXBhY2tlZCAqKklua2xpbmctMi1NaW5pKiogYnVpbGRzIG9uIGlPUyAxOCsgYW5kIG1hY09TIDE1KywgaW5jbHVkaW5nIHRoZSAqKjMuOSs1LjYgR0IqKiBtZW1vcnktYW5kLWRpc2sgZmxhc2ggc3BsaXQgKFtgc2hpbm1lZ2FtaWJvc29uL0lua2xpbmctMi1NaW5pLUxvb2tBdE15UXVhbnQtMy45LTUuNkdCYF0oaHR0cHM6Ly9odWdnaW5nZmFjZS5jby9zaGlubWVnYW1pYm9zb24vSW5rbGluZy0yLU1pbmktTG9va0F0TXlRdWFudC0zLjktNS42R0IpKSBhbmQgb3B0aW9uYWwgNC1iaXQgRFNwYXJrIHNwZWN1bGF0aXZlIGRyYWZ0aW5nLgoKIyMgV2hhdCBpcyBpbmNsdWRlZAoKLSBgSW5rbGluZ0tlcm5lbHMuc3dpZnRgIOKAlCBjdXN0b20gTWV0YWwgdHJlbGxpcyAoYGh0MWDigJNgaHQzYCwgYHJ0cjFg4oCTYHJ0cjRgKSwgTGxveWQtTWF4LCBhbmQgTlZGUDQgbWF0bXVsL21hdG11bC1nYXRoZXIga2VybmVscyBwbHVzIFN5bHZlc3Rlci9QYWxleSByYW5kb21pemVkIEhhZGFtYXJkIHRyYW5zZm9ybXMuCi0gYElua2xpbmcuc3dpZnRgIOKAlCBsb29wZWQgNDgtdmlzaXQgSW5rbGluZy0yLU1pbmkgZGVjb2RlciwgS1YgY2FjaGUsIGBJbmtsaW5nUnVubmVyYCBnZW5lcmF0aW9uIGxvb3AsIGFuZCBgRFNwYXJrRHJhZnRlcmAuCi0gYElua2xpbmdTcGxpdC5zd2lmdGAg4oCUIFJBTStmbGFzaCBzcGxpdCBzdG9yZSAoYGlua2xpbmcyLXNwbGl0LXYxYCAvIGBpbmtsaW5nMi1zcGxpdC12MmApOiBwYWdlLWFsaWduZWQgYHByZWFkYCB3aXRoIGBGX05PQ0FDSEVgIGFuZCBkb3VibGUtYnVmZmVyZWQgYXN5bmMgSS9PIG92ZXJsYXBwZWQgd2l0aCBHUFUgY29tcHV0ZSwgZ3JvdXBlZCBwcmVmaWxsIHN0cmVhbWluZywgY29sZC1leHBlcnQgTFJVIGNhY2hlLCBtZW1vcnktbWFwcGVkIGBpbnQ4ICsgZnAxNmAgdG9rZW4gZW1iZWRkaW5ncyAoYGVtYmVkX2ludDguYmluYCksIGR1YWwgbW9kZS1zd2l0Y2hlZCByb3V0ZXJzIChgcm91dGVyc19lZmZvcnQwLnNhZmV0ZW5zb3JzYCBhdXRvLXNlbGVjdGVkIGZvciBgcmVhc29uaW5nX2VmZm9ydCA9IDBgIHByb21wdHMgd2l0aCB6ZXJvIGV4dHJhIHJlc2lkZW50IFJBTSksIGFuZCB0aGUgU3RhZ2UtMiBsYXllci0xOCBgbW1hcGAgUHJvZHVjdC1LZXkgTWVtb3J5ICsgRW1waXJpY2FsLUJheWVzIG9ibGlxdWUgdHJlZSAoYGwxOF9tZW1vcnlfZmxhc2guYmluYCAvIGBsMThfbWVtb3J5X3JhbS5zYWZldGVuc29yc2ApLgotIGBsYW1xLWlua2xpbmctc3dpZnRgIOKAlCBtaW5pbWFsIG1hY09TIENMSSBydW5uZXIgZm9yIHRva2VuLUlEIHBhcml0eSBjaGVja3MgYW5kIHNwZWVkIGJlbmNobWFya3MuCgojIyBNZWFzdXJlZCBwZXJmb3JtYW5jZSBvbiBpUGhvbmUgQWlyIChgMy45KzUuNiBHQmApCgpNZWFzdXJlZCBvbiBhbiBpUGhvbmUgQWlyIChBMTkgUHJvLCBSZWxlYXNlIGJ1aWxkLCB0aGVybWFsIHN0YXRlIG5vbWluYWwpIHJ1bm5pbmcgYHNoaW5tZWdhbWlib3Nvbi9JbmtsaW5nLTItTWluaS1Mb29rQXRNeVF1YW50LTMuOS01LjZHQmAgd2l0aCBkZWZhdWx0IHJvdXRpbmcgKGBiaWFzID0gMC4wYCwgYDI1NiBNQmAgTFJVIGNhY2hlKToKCi0gKipEZWNvZGUgc3BlZWQ6KiogKio4LjXigJMxMS4wIHRvay9zKiogKGAxMC45OCB0b2svc2AgaGlnaC1lZmZvcnQgbWF0aCwgYDEwLjI2IHRvay9zYCBoaWdoLWVmZm9ydCByZWFzb25pbmcsIGAxMC4xOSB0b2svc2AgbWF0aCwgYDguOTggdG9rL3NgIHJlYXNvbmluZywgYDguOTAgdG9rL3NgIGNvZGUsIGA4LjUyIHRvay9zYCBwcm9zZSkKLSAqKlRpbWUgdG8gZmlyc3QgdG9rZW46KiogKioxLjU54oCTMy41NiBzKiogKDM04oCTNjIgcHJvbXB0IHRva2VucykKLSAqKlBlYWsgbWVtb3J5IGZvb3RwcmludDoqKiAqKjMuODHigJMzLjg0IEdCKioKLSAqKlBhcml0eSB2cy4gbWFjT1MgUHl0aG9uIE1MWCBzcGxpdCBydW50aW1lOioqICoqMzA0IC8gMzA0IHRva2VucyBleGFjdCoqIGFjcm9zcyBhbGwgNiBwcm9tcHRzCgojIyBBZGRpbmcgdG8gYW4gaU9TIG9yIG1hY09TIFhjb2RlIHByb2plY3QKCkFkZCB0aGlzIHBhY2thZ2UgdmlhICoqRmlsZSDihpIgQWRkIFBhY2thZ2UgRGVwZW5kZW5jaWVz4oCmKiogKHBvaW50aW5nIHRvIGBydW50aW1lX3N3aWZ0L2AgaW4gYSBsb2NhbCBjbG9uZSBvZiBgaHR0cHM6Ly9naXRodWIuY29tL1NoaW5NZWdhbWlCb3Nvbi9sb29rYXRteXF1YW50YCkgb3IgcmVmZXJlbmNlIGl0IGluIHlvdXIgYFBhY2thZ2Uuc3dpZnRgOgoKYGBgc3dpZnQKZGVwZW5kZW5jaWVzOiBbCiAgICAucGFja2FnZShwYXRoOiAiLi4vbG9va2F0bXlxdWFudC9ydW50aW1lX3N3aWZ0IiksCl0KYGBgCgojIyMgUmVxdWlyZWQgaU9TIGVudGl0bGVtZW50cwoKRm9yIHRoZSBgMy45KzUuNiBHQmAgYnVpbGQgKH5gMy44NCBHQmAgcGVhayBwaHlzaWNhbCBmb290cHJpbnQpIG9uIGlPUywgZW5hYmxlIHRoZXNlIHN0YW5kYXJkIGVudGl0bGVtZW50cyBpbiB5b3VyIGFwcCdzIGAuZW50aXRsZW1lbnRzYCBmaWxlOgoKYGBgeG1sCjxrZXk+Y29tLmFwcGxlLmRldmVsb3Blci5rZXJuZWwuaW5jcmVhc2VkLW1lbW9yeS1saW1pdDwva2V5Pgo8dHJ1ZS8+CjxrZXk+Y29tLmFwcGxlLmRldmVsb3Blci5rZXJuZWwuZXh0ZW5kZWQtdmlydHVhbC1hZGRyZXNzaW5nPC9rZXk+Cjx0cnVlLz4KYGBgCgojIyBCYXNpYyBTd2lmdCB1c2FnZQoKYGBgc3dpZnQKaW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IExvb2tBdE15UXVhbnRJbmtsaW5nCgovLyBPcHRpb25hbCBvdmVycmlkZXMgKHNldCBiZWZvcmUgbG9hZGluZyk6Cklua2xpbmdTcGxpdFN0b3JlLmNhY2hlQnl0ZXNPdmVycmlkZSA9IDI1Nl8wMDBfMDAwCklua2xpbmdTcGxpdFN0b3JlLnJvdXRlckJpYXNEZWx0YSA9IDAuMApJbmtsaW5nU3BsaXRTdG9yZS5yb3V0ZXJNb2RlT3ZlcnJpZGUgPSAuYXV0byAvLyAuYXV0byAoZGVmYXVsdCksIC5oaWdoRWZmb3J0LCBvciAuZWZmb3J0MAoKLy8gRGlyZWN0b3J5IGNvbnRhaW5pbmcgdGhlIGRvd25sb2FkZWQgSHVnZ2luZyBGYWNlIG1vZGVsIGZpbGVzIChzcGxpdC5qc29uLCBsYXllcl8qLnNhZmV0ZW5zb3JzLCBsYXllcl8qX2NvbGQuYmluLCAuLi4pCmxldCBtb2RlbERpciA9IFVSTChmaWxlVVJMV2l0aFBhdGg6ICIvcGF0aC90by9JbmtsaW5nLTItTWluaS1Mb29rQXRNeVF1YW50LTMuOS01LjZHQiIpCmxldCBtb2RlbCA9IHRyeSBJbmtsaW5nMk1vZGVsKGRpcmVjdG9yeTogbW9kZWxEaXIpCgovLyBHcmVlZHkgZ2VuZXJhdGlvbiBmcm9tIHRva2VuaXplZCBwcm9tcHQgSURzCmxldCByZXN1bHQgPSBJbmtsaW5nUnVubmVyLmdlbmVyYXRlKAogICAgdGFyZ2V0OiBtb2RlbCwKICAgIHByb21wdDogcHJvbXB0VG9rZW5JZHMsCiAgICBtYXhUb2tlbnM6IDI1NgopCnByaW50KCJHZW5lcmF0ZWQgXChyZXN1bHQuZ2VuZXJhdGVkVG9rZW5zKSB0b2tlbnMgYXQgXChyZXN1bHQuZGVjb2RlVG9rZW5zUGVyU2Vjb25kKSB0b2svcyAocGVhayBcKHJlc3VsdC5mb290cHJpbnRQZWFrR0IpIEdCKSIpCmBgYAoKRm9yIHRva2VuLWJ5LXRva2VuIHN0cmVhbWluZyBvciBjdXN0b20gc2FtcGxpbmcsIGNyZWF0ZSBhIGNhY2hlIHdpdGggYGxldCBjYWNoZSA9IG1vZGVsLm1ha2VDYWNoZSgpYCBhbmQgY2FsbCBgbW9kZWwuZm9yd2FyZENvcmUodG9rZW5JZHMsIGNhY2hlOiBjYWNoZSwgYWxsTG9naXRzOiBmYWxzZSlgIChyZXR1cm5zIGxvZ2l0cykgb3IgYG1vZGVsLmZvcndhcmRHcmVlZHkodG9rZW5JZHMsIGNhY2hlOiBjYWNoZSwgYWxsUG9zaXRpb25zOiBmYWxzZSlgIChyZXR1cm5zIGFyZ21heCB0b2tlbiBJRHMgZGlyZWN0bHkpLgoKIyMgQnVpbGRpbmcgYW5kIHRlc3Rpbmcgb24gbWFjT1MKCkJlY2F1c2UgYG1seC1zd2lmdGAgY29tcGlsZXMgTWV0YWwgc2hhZGVyIGxpYnJhcmllcyAoYC5tZXRhbGxpYmApLCBidWlsZCBhbmQgdGVzdCB3aXRoIGB4Y29kZWJ1aWxkYDoKCmBgYHNoCmNkIHJ1bnRpbWVfc3dpZnQKeGNvZGVidWlsZCB0ZXN0IC1zY2hlbWUgTG9va0F0TXlRdWFudElua2xpbmctUGFja2FnZSAtZGVzdGluYXRpb24gJ3BsYXRmb3JtPW1hY09TJwp4Y29kZWJ1aWxkIGJ1aWxkIC1zY2hlbWUgTG9va0F0TXlRdWFudElua2xpbmcgLWRlc3RpbmF0aW9uICdnZW5lcmljL3BsYXRmb3JtPWlPUycKYGBgCg==
+# LookAtMyQuant Swift Runtime (iOS & macOS)
+
+Standalone Swift Package (`LookAtMyQuantInkling`) built on [`mlx-swift`](https://github.com/ml-explore/mlx-swift) for running bit-packed **Inkling-2-Mini** builds on iOS 18+ and macOS 15+, including the **3.9+5.6 GB** memory-and-disk flash split ([`shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB`](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB)) and optional 4-bit DSpark speculative drafting.
+
+## What is included
+
+- `InklingKernels.swift` — custom Metal trellis (`ht1`–`ht3`, `rtr1`–`rtr4`), Lloyd-Max, and NVFP4 matmul/matmul-gather kernels plus Sylvester/Paley randomized Hadamard transforms.
+- `Inkling.swift` — looped 48-visit Inkling-2-Mini decoder, KV cache, `InklingRunner` generation loop, and `DSparkDrafter`.
+- `InklingSplit.swift` — RAM+flash split store (`inkling2-split-v1` / `inkling2-split-v2`): page-aligned `pread` with `F_NOCACHE` and double-buffered async I/O overlapped with GPU compute, grouped prefill streaming, cold-expert LRU cache, memory-mapped `int8 + fp16` token embeddings (`embed_int8.bin`), dual mode-switched routers (`routers_effort0.safetensors` auto-selected for `reasoning_effort = 0` prompts with zero extra resident RAM), and the Stage-2 layer-18 `mmap` Product-Key Memory + Empirical-Bayes oblique tree (`l18_memory_flash.bin` / `l18_memory_ram.safetensors`).
+- `lamq-inkling-swift` — minimal macOS CLI runner for token-ID parity checks and speed benchmarks.
+
+## Measured performance on iPhone Air (`3.9+5.6 GB`)
+
+Measured on an iPhone Air (A19 Pro, Release build, thermal state nominal) running `shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB` with default routing (`bias = 0.0`, `256 MB` LRU cache):
+
+- **Decode speed:** **8.5–11.0 tok/s** (`10.98 tok/s` high-effort math, `10.26 tok/s` high-effort reasoning, `10.19 tok/s` math, `8.98 tok/s` reasoning, `8.90 tok/s` code, `8.52 tok/s` prose)
+- **Time to first token:** **1.59–3.56 s** (34–62 prompt tokens)
+- **Peak memory footprint:** **3.81–3.84 GB**
+- **Parity vs. macOS Python MLX split runtime:** **304 / 304 tokens exact** across all 6 prompts
+
+## Adding to an iOS or macOS Xcode project
+
+Add this package via **File → Add Package Dependencies…** (pointing to `runtime_swift/` in a local clone of `https://github.com/ShinMegamiBoson/lookatmyquant`) or reference it in your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(path: "../lookatmyquant/runtime_swift"),
+]
+```
+
+### Required iOS entitlements
+
+For the `3.9+5.6 GB` build (~`3.84 GB` peak physical footprint) on iOS, enable these standard entitlements in your app's `.entitlements` file:
+
+```xml
+<key>com.apple.developer.kernel.increased-memory-limit</key>
+<true/>
+<key>com.apple.developer.kernel.extended-virtual-addressing</key>
+<true/>
+```
+
+## Basic Swift usage
+
+```swift
+import Foundation
+import LookAtMyQuantInkling
+
+// Optional overrides (set before loading):
+InklingSplitStore.cacheBytesOverride = 256_000_000
+InklingSplitStore.routerBiasDelta = 0.0
+InklingSplitStore.routerModeOverride = .auto // .auto (default), .highEffort, or .effort0
+
+// Directory containing the downloaded Hugging Face model files (split.json, layer_*.safetensors, layer_*_cold.bin, ...)
+let modelDir = URL(fileURLWithPath: "/path/to/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB")
+let model = try Inkling2Model(directory: modelDir)
+
+// Greedy generation from tokenized prompt IDs
+let result = InklingRunner.generate(
+    target: model,
+    prompt: promptTokenIds,
+    maxTokens: 256
+)
+print("Generated \(result.generatedTokens) tokens at \(result.decodeTokensPerSecond) tok/s (peak \(result.footprintPeakGB) GB)")
+```
+
+For token-by-token streaming or custom sampling, create a cache with `let cache = model.makeCache()` and call `model.forwardCore(tokenIds, cache: cache, allLogits: false)` (returns logits) or `model.forwardGreedy(tokenIds, cache: cache, allPositions: false)` (returns argmax token IDs directly).
+
+## Building and testing on macOS
+
+Because `mlx-swift` compiles Metal shader libraries (`.metallib`), build and test with `xcodebuild`:
+
+```sh
+cd runtime_swift
+xcodebuild test -scheme LookAtMyQuantInkling-Package -destination 'platform=macOS'
+xcodebuild build -scheme LookAtMyQuantInkling -destination 'generic/platform=iOS'
+```
