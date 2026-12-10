@@ -1,1 +1,106 @@
-aW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IExvb2tBdE15UXVhbnRJbmtsaW5nCmltcG9ydCBNTFgKCmZ1bmMgdXNhZ2UoKSAtPiBOZXZlciB7CiAgICBmcHV0cygKICAgICAgICAiIiIKICAgICAgICBVc2FnZTogbGFtcS1pbmtsaW5nLXN3aWZ0IC0tbW9kZWwgPGRpcj4gLS1wcm9tcHQtaWRzIDxpZCxpZCwuLi4+IFstLW1heC10b2tlbnMgNjRdIFstLWNhY2hlLW1iIDI1Nl0gWy0tYmlhcyAwLjBdIFstLXJvdXRlci1tb2RlIGF1dG98aGV8ZWZmb3J0MF0gWy0tbm8tZW9zXQogICAgICAgICIiIiwKICAgICAgICBzdGRlcnIKICAgICkKICAgIGV4aXQoMikKfQoKdmFyIG1vZGVsUGF0aDogU3RyaW5nPwp2YXIgcHJvbXB0SWRzUmF3OiBTdHJpbmc/CnZhciBtYXhUb2tlbnMgPSA2NAp2YXIgY2FjaGVNQjogSW50Pwp2YXIgcm91dGVyQmlhczogRmxvYXQgPSAwLjAKdmFyIHJvdXRlck1vZGU6IElua2xpbmdSb3V0ZXJNb2RlID0gLmF1dG8KdmFyIGlnbm9yZUVPUyA9IGZhbHNlCgp2YXIgaSA9IDEKbGV0IGFyZ3MgPSBDb21tYW5kTGluZS5hcmd1bWVudHMKd2hpbGUgaSA8IGFyZ3MuY291bnQgewogICAgc3dpdGNoIGFyZ3NbaV0gewogICAgY2FzZSAiLS1tb2RlbCI6CiAgICAgICAgaSArPSAxOyBndWFyZCBpIDwgYXJncy5jb3VudCBlbHNlIHsgdXNhZ2UoKSB9CiAgICAgICAgbW9kZWxQYXRoID0gYXJnc1tpXQogICAgY2FzZSAiLS1wcm9tcHQtaWRzIjoKICAgICAgICBpICs9IDE7IGd1YXJkIGkgPCBhcmdzLmNvdW50IGVsc2UgeyB1c2FnZSgpIH0KICAgICAgICBwcm9tcHRJZHNSYXcgPSBhcmdzW2ldCiAgICBjYXNlICItLW1heC10b2tlbnMiOgogICAgICAgIGkgKz0gMTsgZ3VhcmQgaSA8IGFyZ3MuY291bnQsIGxldCB2ID0gSW50KGFyZ3NbaV0pIGVsc2UgeyB1c2FnZSgpIH0KICAgICAgICBtYXhUb2tlbnMgPSB2CiAgICBjYXNlICItLWNhY2hlLW1iIjoKICAgICAgICBpICs9IDE7IGd1YXJkIGkgPCBhcmdzLmNvdW50LCBsZXQgdiA9IEludChhcmdzW2ldKSBlbHNlIHsgdXNhZ2UoKSB9CiAgICAgICAgY2FjaGVNQiA9IHYKICAgIGNhc2UgIi0tYmlhcyI6CiAgICAgICAgaSArPSAxOyBndWFyZCBpIDwgYXJncy5jb3VudCwgbGV0IHYgPSBGbG9hdChhcmdzW2ldKSBlbHNlIHsgdXNhZ2UoKSB9CiAgICAgICAgcm91dGVyQmlhcyA9IHYKICAgIGNhc2UgIi0tcm91dGVyLW1vZGUiOgogICAgICAgIGkgKz0gMTsgZ3VhcmQgaSA8IGFyZ3MuY291bnQsIGxldCBtID0gSW5rbGluZ1JvdXRlck1vZGUocmF3VmFsdWU6IGFyZ3NbaV0pIGVsc2UgeyB1c2FnZSgpIH0KICAgICAgICByb3V0ZXJNb2RlID0gbQogICAgY2FzZSAiLS1uby1lb3MiOgogICAgICAgIGlnbm9yZUVPUyA9IHRydWUKICAgIGRlZmF1bHQ6CiAgICAgICAgdXNhZ2UoKQogICAgfQogICAgaSArPSAxCn0KCmd1YXJkIGxldCBtb2RlbFBhdGgsIGxldCBwcm9tcHRJZHNSYXcgZWxzZSB7IHVzYWdlKCkgfQpsZXQgcHJvbXB0SWRzID0gcHJvbXB0SWRzUmF3LnNwbGl0KHNlcGFyYXRvcjogIiwiKS5jb21wYWN0TWFwIHsgSW50KCQwLnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKSkgfQpndWFyZCAhcHJvbXB0SWRzLmlzRW1wdHkgZWxzZSB7IHVzYWdlKCkgfQoKaWYgbGV0IGNhY2hlTUIgewogICAgSW5rbGluZ1NwbGl0U3RvcmUuY2FjaGVCeXRlc092ZXJyaWRlID0gY2FjaGVNQiAqIDFfMDAwXzAwMAp9Cklua2xpbmdTcGxpdFN0b3JlLnJvdXRlckJpYXNEZWx0YSA9IHJvdXRlckJpYXMKSW5rbGluZ1NwbGl0U3RvcmUucm91dGVyTW9kZU92ZXJyaWRlID0gcm91dGVyTW9kZQoKbGV0IHRMb2FkMCA9IENGQWJzb2x1dGVUaW1lR2V0Q3VycmVudCgpCmxldCBtb2RlbFVSTCA9IFVSTChmaWxlVVJMV2l0aFBhdGg6IG1vZGVsUGF0aCkKbGV0IG1vZGVsOiBJbmtsaW5nMk1vZGVsCmRvIHsKICAgIG1vZGVsID0gdHJ5IElua2xpbmcyTW9kZWwoZGlyZWN0b3J5OiBtb2RlbFVSTCkKfSBjYXRjaCB7CiAgICBmcHV0cygiRmFpbGVkIHRvIGxvYWQgbW9kZWwgZnJvbSBcKG1vZGVsUGF0aCk6IFwoZXJyb3IpXG4iLCBzdGRlcnIpCiAgICBleGl0KDEpCn0KbGV0IGxvYWRTID0gQ0ZBYnNvbHV0ZVRpbWVHZXRDdXJyZW50KCkgLSB0TG9hZDAKbGV0IG1lbUxvYWRlZCA9IElua2xpbmdNZW1vcnlJbmZvLmZvb3RwcmludEdCKCkKcHJpbnQoU3RyaW5nKGZvcm1hdDogIltsb2FkXSAlLjJmcyBmb290cHJpbnQ9JS4zZkdCIHBlYWs9JS4zZkdCIHNwbGl0PSVAIiwgbG9hZFMsIG1lbUxvYWRlZC5jdXJyZW50LCBtZW1Mb2FkZWQucGVhaywgbW9kZWwuc3BsaXQgIT0gbmlsID8gInllcyIgOiAibm8iKSkKCm1vZGVsLnNwbGl0Py5yZXNldFN0YXRzKCkKbGV0IGVvczogU2V0PEludD4gPSBpZ25vcmVFT1MgPyBbXSA6IFsyMDBfMDEwLCAyMDBfMDA2LCAxOTlfOTk5XQpsZXQgcmVzID0gSW5rbGluZ1J1bm5lci5nZW5lcmF0ZSgKICAgIHRhcmdldDogbW9kZWwsCiAgICBkcmFmdGVyOiBuaWwsCiAgICBwcm9tcHQ6IHByb21wdElkcywKICAgIG1heFRva2VuczogbWF4VG9rZW5zLAogICAgZW9zSWRzOiBlb3MsCiAgICBuYW1lOiBtb2RlbFVSTC5sYXN0UGF0aENvbXBvbmVudAopCgpwcmludChTdHJpbmcoCiAgICBmb3JtYXQ6ICJbZ2VuXSB0b2tlbnM9JWQgdHRmdD0lLjJmcyBkZWNvZGU9JS4yZiB0b2svcyBwZWFrPSUuM2ZHQiB0aGVybWFsPSVAIiwKICAgIHJlcy5nZW5lcmF0ZWRUb2tlbnMsIHJlcy50aW1lVG9GaXJzdFRva2VuUywgcmVzLmRlY29kZVRva2Vuc1BlclNlY29uZCwgcmVzLmZvb3RwcmludFBlYWtHQiwgcmVzLnRoZXJtYWwKKSkKaWYgbGV0IHN0b3JlID0gbW9kZWwuc3BsaXQgewogICAgbGV0IHByZSA9IHN0b3JlLnByZWZpbGxTdGF0cwogICAgbGV0IGRlYyA9IHN0b3JlLnN0YXRzIC0gcHJlCiAgICBsZXQgdG9rTiA9IG1heCgxLCByZXMuZ2VuZXJhdGVkVG9rZW5zIC0gMSkKICAgIGxldCBoaXRQY3QgPSBkZWMuY2FsbHMgPiAwID8gMTAwLjAgKiBEb3VibGUoZGVjLmtlcHQgKyBkZWMuY2FjaGVkKSAvIERvdWJsZShkZWMuY2FsbHMpIDogMAogICAgcHJpbnQoU3RyaW5nKAogICAgICAgIGZvcm1hdDogIltzcGxpdF0gbW9kZT0lQCBzd2l0Y2hlcz0lZCBwcmVmaWxsX21iPSUuMWYgZGVjb2RlX21iX3Blcl90b2s9JS4xZiBoaXQ9JS4xZiUlIGwxOF9rYl9wZXJfdG9rPSUuMWYiLAogICAgICAgIHN0b3JlLmFjdGl2ZVJvdXRlck1vZGUucmF3VmFsdWUsCiAgICAgICAgc3RvcmUuc3RhdHMucm91dGVyU3dpdGNoZXMsCiAgICAgICAgRG91YmxlKHByZS5ieXRlc1JlYWQpIC8gMWU2LAogICAgICAgIERvdWJsZShkZWMuYnl0ZXNSZWFkKSAvIDFlNiAvIERvdWJsZSh0b2tOKSwKICAgICAgICBoaXRQY3QsCiAgICAgICAgRG91YmxlKGRlYy5sMThCeXRlc1JlYWQpIC8gMWUzIC8gRG91YmxlKHRva04pCiAgICApKQp9CnByaW50KCJbaWRzXSBcKHJlcy50b2tlbklkcykiKQo=
+import Foundation
+import LookAtMyQuantInkling
+import MLX
+
+func usage() -> Never {
+    fputs(
+        """
+        Usage: lamq-inkling-swift --model <dir> --prompt-ids <id,id,...> [--max-tokens 64] [--cache-mb 256] [--bias 0.0] [--router-mode auto|he|effort0] [--no-eos]
+        """,
+        stderr
+    )
+    exit(2)
+}
+
+var modelPath: String?
+var promptIdsRaw: String?
+var maxTokens = 64
+var cacheMB: Int?
+var routerBias: Float = 0.0
+var routerMode: InklingRouterMode = .auto
+var ignoreEOS = false
+
+var i = 1
+let args = CommandLine.arguments
+while i < args.count {
+    switch args[i] {
+    case "--model":
+        i += 1; guard i < args.count else { usage() }
+        modelPath = args[i]
+    case "--prompt-ids":
+        i += 1; guard i < args.count else { usage() }
+        promptIdsRaw = args[i]
+    case "--max-tokens":
+        i += 1; guard i < args.count, let v = Int(args[i]) else { usage() }
+        maxTokens = v
+    case "--cache-mb":
+        i += 1; guard i < args.count, let v = Int(args[i]) else { usage() }
+        cacheMB = v
+    case "--bias":
+        i += 1; guard i < args.count, let v = Float(args[i]) else { usage() }
+        routerBias = v
+    case "--router-mode":
+        i += 1; guard i < args.count, let m = InklingRouterMode(rawValue: args[i]) else { usage() }
+        routerMode = m
+    case "--no-eos":
+        ignoreEOS = true
+    default:
+        usage()
+    }
+    i += 1
+}
+
+guard let modelPath, let promptIdsRaw else { usage() }
+let promptIds = promptIdsRaw.split(separator: ",").compactMap { Int($0.trimmingCharacters(in: .whitespaces)) }
+guard !promptIds.isEmpty else { usage() }
+
+if let cacheMB {
+    InklingSplitStore.cacheBytesOverride = cacheMB * 1_000_000
+}
+InklingSplitStore.routerBiasDelta = routerBias
+InklingSplitStore.routerModeOverride = routerMode
+
+let tLoad0 = CFAbsoluteTimeGetCurrent()
+let modelURL = URL(fileURLWithPath: modelPath)
+let model: Inkling2Model
+do {
+    model = try Inkling2Model(directory: modelURL)
+} catch {
+    fputs("Failed to load model from \(modelPath): \(error)\n", stderr)
+    exit(1)
+}
+let loadS = CFAbsoluteTimeGetCurrent() - tLoad0
+let memLoaded = InklingMemoryInfo.footprintGB()
+print(String(format: "[load] %.2fs footprint=%.3fGB peak=%.3fGB split=%@", loadS, memLoaded.current, memLoaded.peak, model.split != nil ? "yes" : "no"))
+
+model.split?.resetStats()
+let eos: Set<Int> = ignoreEOS ? [] : [200_010, 200_006, 199_999]
+let res = InklingRunner.generate(
+    target: model,
+    drafter: nil,
+    prompt: promptIds,
+    maxTokens: maxTokens,
+    eosIds: eos,
+    name: modelURL.lastPathComponent
+)
+
+print(String(
+    format: "[gen] tokens=%d ttft=%.2fs decode=%.2f tok/s peak=%.3fGB thermal=%@",
+    res.generatedTokens, res.timeToFirstTokenS, res.decodeTokensPerSecond, res.footprintPeakGB, res.thermal
+))
+if let store = model.split {
+    let pre = store.prefillStats
+    let dec = store.stats - pre
+    let tokN = max(1, res.generatedTokens - 1)
+    let hitPct = dec.calls > 0 ? 100.0 * Double(dec.kept + dec.cached) / Double(dec.calls) : 0
+    print(String(
+        format: "[split] mode=%@ switches=%d prefill_mb=%.1f decode_mb_per_tok=%.1f hit=%.1f%% l18_kb_per_tok=%.1f",
+        store.activeRouterMode.rawValue,
+        store.stats.routerSwitches,
+        Double(pre.bytesRead) / 1e6,
+        Double(dec.bytesRead) / 1e6 / Double(tokN),
+        hitPct,
+        Double(dec.l18BytesRead) / 1e3 / Double(tokN)
+    ))
+}
+print("[ids] \(res.tokenIds)")
