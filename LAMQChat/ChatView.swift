@@ -11,6 +11,10 @@ struct ChatView: View {
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
+                modelPickerBar
+
+                Divider()
+
                 if let errorMessage = viewModel.errorMessage {
                     errorBanner(errorMessage)
                 }
@@ -35,6 +39,19 @@ struct ChatView: View {
     }
 
     // MARK: - サブビュー
+
+    private var modelPickerBar: some View {
+        Picker("モデル", selection: $viewModel.selectedModel) {
+            ForEach(ModelKind.allCases) { kind in
+                Text(kind.displayName).tag(kind)
+            }
+        }
+        .pickerStyle(.segmented)
+        .disabled(viewModel.isGenerating)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 8)
+        .background(Color(.systemBackground))
+    }
 
     private var messageList: some View {
         ScrollViewReader { proxy in
@@ -70,6 +87,9 @@ struct ChatView: View {
                 scrollToBottom(proxy: proxy)
             }
             .onChange(of: viewModel.isGenerating) { _, _ in
+                scrollToBottom(proxy: proxy)
+            }
+            .onChange(of: viewModel.selectedModel) { _, _ in
                 scrollToBottom(proxy: proxy)
             }
         }
