@@ -1,1 +1,126 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vLyDjg6Ljg4fjg6vmnKrjg4Djgqbjg7Pjg63jg7zjg4nmmYLjgavooajnpLrjgZnjgovjg4Djgqbjg7Pjg63jg7zjg4nnlLvpnaIKc3RydWN0IERvd25sb2FkVmlldzogVmlldyB7CiAgICBAT2JzZXJ2ZWRPYmplY3QgdmFyIG1vZGVsU3RvcmU6IE1vZGVsU3RvcmUKCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBWU3RhY2soc3BhY2luZzogMjQpIHsKICAgICAgICAgICAgU3BhY2VyKCkKCiAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6ICJhcnJvdy5kb3duLmNpcmNsZSIpCiAgICAgICAgICAgICAgICAuZm9udCguc3lzdGVtKHNpemU6IDU2KSkKICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoQ29sb3IuYWNjZW50Q29sb3IpCgogICAgICAgICAgICBUZXh0KCJMQU1RIENoYXQiKQogICAgICAgICAgICAgICAgLmZvbnQoLmxhcmdlVGl0bGUpCiAgICAgICAgICAgICAgICAuZm9udFdlaWdodCguYm9sZCkKCiAgICAgICAgICAgIFRleHQoIklua2xpbmctMi1NaW5p77yIMjYuNEIgTW9F77yJ44KS56uv5pyr5LiK44Gn5YuV44GL44GX44G+44GZ44CC44Oi44OH44Or44Gu44OA44Km44Oz44Ot44O844OJ44Gr57SEOS41R0Llv4XopoHjgafjgZnjgIJXaS1GaeaOqOWlqOOAgiIpCiAgICAgICAgICAgICAgICAuZm9udCguYm9keSkKICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgICAgIC5tdWx0aWxpbmVUZXh0QWxpZ25tZW50KC5jZW50ZXIpCiAgICAgICAgICAgICAgICAucGFkZGluZyguaG9yaXpvbnRhbCwgOCkKCiAgICAgICAgICAgIHN0YXR1c1NlY3Rpb24KICAgICAgICAgICAgICAgIC5wYWRkaW5nKC50b3AsIDgpCgogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgIH0KICAgICAgICAucGFkZGluZygyNCkKICAgIH0KCiAgICBAVmlld0J1aWxkZXIKICAgIHByaXZhdGUgdmFyIHN0YXR1c1NlY3Rpb246IHNvbWUgVmlldyB7CiAgICAgICAgc3dpdGNoIG1vZGVsU3RvcmUuc3RhdGUgewogICAgICAgIGNhc2UgLm5vdERvd25sb2FkZWQ6CiAgICAgICAgICAgIEJ1dHRvbiB7CiAgICAgICAgICAgICAgICBtb2RlbFN0b3JlLnN0YXJ0RG93bmxvYWQoKQogICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICBUZXh0KCLjg6Ljg4fjg6vjgpLjg4Djgqbjg7Pjg63jg7zjg4kiKQogICAgICAgICAgICAgICAgICAgIC5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5KQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5idXR0b25TdHlsZSguYm9yZGVyZWRQcm9taW5lbnQpCiAgICAgICAgICAgIC5jb250cm9sU2l6ZSgubGFyZ2UpCgogICAgICAgIGNhc2UgLmRvd25sb2FkaW5nKGxldCBwcm9ncmVzcyk6CiAgICAgICAgICAgIFZTdGFjayhzcGFjaW5nOiAxMikgewogICAgICAgICAgICAgICAgUHJvZ3Jlc3NWaWV3KHZhbHVlOiBwcm9ncmVzcywgdG90YWw6IDEuMCkKICAgICAgICAgICAgICAgICAgICAucHJvZ3Jlc3NWaWV3U3R5bGUoLmxpbmVhcikKCiAgICAgICAgICAgICAgICBIU3RhY2sgewogICAgICAgICAgICAgICAgICAgIFRleHQoU3RyaW5nKGZvcm1hdDogIiUuMWYlJSIsIHByb2dyZXNzICogMTAwKSkKICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLmhlYWRsaW5lKQogICAgICAgICAgICAgICAgICAgICAgICAubW9ub3NwYWNlZERpZ2l0KCkKICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgIGlmIG1vZGVsU3RvcmUudG90YWxCeXRlcyA+IDAgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCJcKGZvcm1hdE1CKG1vZGVsU3RvcmUuZG93bmxvYWRlZEJ5dGVzKSkgLyBcKGZvcm1hdE1CKG1vZGVsU3RvcmUudG90YWxCeXRlcykpIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5mb250KC5zdWJoZWFkbGluZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5tb25vc3BhY2VkRGlnaXQoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIuODleOCoeOCpOODq+S4gOimp+OCkuWPluW+l+S4reKApiIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmICFtb2RlbFN0b3JlLmN1cnJlbnRGaWxlTmFtZS5pc0VtcHR5IHsKICAgICAgICAgICAgICAgICAgICBUZXh0KG1vZGVsU3RvcmUuY3VycmVudEZpbGVOYW1lKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikKICAgICAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQogICAgICAgICAgICAgICAgICAgICAgICAubGluZUxpbWl0KDEpCiAgICAgICAgICAgICAgICAgICAgICAgIC50cnVuY2F0aW9uTW9kZSgubWlkZGxlKQogICAgICAgICAgICAgICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSwgYWxpZ25tZW50OiAubGVhZGluZykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICBjYXNlIC52ZXJpZnlpbmc6CiAgICAgICAgICAgIFZTdGFjayhzcGFjaW5nOiAxMikgewogICAgICAgICAgICAgICAgUHJvZ3Jlc3NWaWV3KCkKICAgICAgICAgICAgICAgIFRleHQoIuODgOOCpuODs+ODreODvOODieOBl+OBn+ODleOCoeOCpOODq+OCkuaknOiovOOBl+OBpuOBhOOBvuOBmeKApiIpCiAgICAgICAgICAgICAgICAgICAgLmZvbnQoLnN1YmhlYWRsaW5lKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkKICAgICAgICAgICAgfQoKICAgICAgICBjYXNlIC5mYWlsZWQobGV0IG1lc3NhZ2UpOgogICAgICAgICAgICBWU3RhY2soc3BhY2luZzogMTYpIHsKICAgICAgICAgICAgICAgIEhTdGFjayhhbGlnbm1lbnQ6IC50b3AsIHNwYWNpbmc6IDgpIHsKICAgICAgICAgICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiAiZXhjbGFtYXRpb25tYXJrLnRyaWFuZ2xlLmZpbGwiKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZFN0eWxlKC5yZWQpCiAgICAgICAgICAgICAgICAgICAgVGV4dChtZXNzYWdlKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoLnJlZCkKICAgICAgICAgICAgICAgICAgICAgICAgLm11bHRpbGluZVRleHRBbGlnbm1lbnQoLmxlYWRpbmcpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSwgYWxpZ25tZW50OiAubGVhZGluZykKICAgICAgICAgICAgICAgIC5wYWRkaW5nKDEyKQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoQ29sb3IucmVkLm9wYWNpdHkoMC4xKSkKICAgICAgICAgICAgICAgIC5jbGlwU2hhcGUoUm91bmRlZFJlY3RhbmdsZShjb3JuZXJSYWRpdXM6IDEwKSkKCiAgICAgICAgICAgICAgICBCdXR0b24gewogICAgICAgICAgICAgICAgICAgIG1vZGVsU3RvcmUuc3RhcnREb3dubG9hZCgpCiAgICAgICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgi5YaN6Kmm6KGMIikKICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYnV0dG9uU3R5bGUoLmJvcmRlcmVkUHJvbWluZW50KQogICAgICAgICAgICAgICAgLmNvbnRyb2xTaXplKC5sYXJnZSkKICAgICAgICAgICAgfQoKICAgICAgICBjYXNlIC5yZWFkeToKICAgICAgICAgICAgVlN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgICAgICAgICBQcm9ncmVzc1ZpZXcoKQogICAgICAgICAgICAgICAgVGV4dCgi44Oi44OH44Or44Gu5rqW5YKZ44GM5a6M5LqG44GX44G+44GX44GfIikKICAgICAgICAgICAgICAgICAgICAuZm9udCguc3ViaGVhZGxpbmUpCiAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vLyDjg5DjgqTjg4jmlbDjgpIgTUIg5Y2Y5L2N44Gu5paH5a2X5YiX44Gr5pW05b2i44GZ44KLCiAgICBwcml2YXRlIGZ1bmMgZm9ybWF0TUIoXyBieXRlczogSW50NjQpIC0+IFN0cmluZyB7CiAgICAgICAgbGV0IG1lZ2FieXRlcyA9IERvdWJsZShieXRlcykgLyAxXzA0OF81NzYuMAogICAgICAgIHJldHVybiBTdHJpbmcoZm9ybWF0OiAiJS4xZiBNQiIsIG1lZ2FieXRlcykKICAgIH0KfQo=
+import SwiftUI
+
+/// モデル未ダウンロード時に表示するダウンロード画面
+struct DownloadView: View {
+    @ObservedObject var modelStore: ModelStore
+
+    var body: some View {
+        VStack(spacing: 24) {
+            Spacer()
+
+            Image(systemName: "arrow.down.circle")
+                .font(.system(size: 56))
+                .foregroundStyle(Color.accentColor)
+
+            Text("LAMQ Chat")
+                .font(.largeTitle)
+                .fontWeight(.bold)
+
+            Text("Inkling-2-Mini（26.4B MoE）を端末上で動かします。モデルのダウンロードに約9.5GB必要です。Wi-Fi推奨。")
+                .font(.body)
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+                .padding(.horizontal, 8)
+
+            statusSection
+                .padding(.top, 8)
+
+            Spacer()
+        }
+        .padding(24)
+    }
+
+    @ViewBuilder
+    private var statusSection: some View {
+        switch modelStore.state {
+        case .notDownloaded:
+            Button {
+                modelStore.startDownload()
+            } label: {
+                Text("モデルをダウンロード")
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(.borderedProminent)
+            .controlSize(.large)
+
+        case .downloading(let progress):
+            VStack(spacing: 12) {
+                ProgressView(value: progress, total: 1.0)
+                    .progressViewStyle(.linear)
+
+                HStack {
+                    Text(String(format: "%.1f%%", progress * 100))
+                        .font(.headline)
+                        .monospacedDigit()
+                    Spacer()
+                    if modelStore.totalBytes > 0 {
+                        Text("\(formatMB(modelStore.downloadedBytes)) / \(formatMB(modelStore.totalBytes))")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                            .monospacedDigit()
+                    } else {
+                        Text("ファイル一覧を取得中…")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+
+                if !modelStore.currentFileName.isEmpty {
+                    Text(modelStore.currentFileName)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                        .truncationMode(.middle)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+            }
+
+        case .verifying:
+            VStack(spacing: 12) {
+                ProgressView()
+                Text("ダウンロードしたファイルを検証しています…")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+
+        case .failed(let message):
+            VStack(spacing: 16) {
+                HStack(alignment: .top, spacing: 8) {
+                    Image(systemName: "exclamationmark.triangle.fill")
+                        .foregroundStyle(.red)
+                    Text(message)
+                        .font(.subheadline)
+                        .foregroundStyle(.red)
+                        .multilineTextAlignment(.leading)
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(12)
+                .background(Color.red.opacity(0.1))
+                .clipShape(RoundedRectangle(cornerRadius: 10))
+
+                Button {
+                    modelStore.startDownload()
+                } label: {
+                    Text("再試行")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+            }
+
+        case .ready:
+            VStack(spacing: 12) {
+                ProgressView()
+                Text("モデルの準備が完了しました")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    /// バイト数を MB 単位の文字列に整形する
+    private func formatMB(_ bytes: Int64) -> String {
+        let megabytes = Double(bytes) / 1_048_576.0
+        return String(format: "%.1f MB", megabytes)
+    }
+}
