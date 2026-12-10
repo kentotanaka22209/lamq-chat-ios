@@ -1,1 +1,454 @@
-aW1wb3J0IENvbWJpbmUKaW1wb3J0IEZvdW5kYXRpb24KCi8vLyDjg6Ljg4fjg6vjg5XjgqHjgqTjg6vjga7jg4Djgqbjg7Pjg63jg7zjg4njgajjg63jg7zjgqvjg6vkv53lrZjnirbmhYvjgpLnrqHnkIbjgZnjgovjgrnjg4jjgqIKQE1haW5BY3RvcgpmaW5hbCBjbGFzcyBNb2RlbFN0b3JlOiBPYnNlcnZhYmxlT2JqZWN0IHsKICAgIC8vLyDjg6Ljg4fjg6vjga7mupblgpnnirbmhYsKICAgIGVudW0gU3RhdGU6IEVxdWF0YWJsZSB7CiAgICAgICAgY2FzZSBub3REb3dubG9hZGVkCiAgICAgICAgY2FzZSBkb3dubG9hZGluZyhEb3VibGUpCiAgICAgICAgY2FzZSB2ZXJpZnlpbmcKICAgICAgICBjYXNlIHJlYWR5CiAgICAgICAgY2FzZSBmYWlsZWQoU3RyaW5nKQogICAgfQoKICAgIEBQdWJsaXNoZWQgdmFyIHN0YXRlOiBTdGF0ZSA9IC5ub3REb3dubG9hZGVkCiAgICAvLy8g44OA44Km44Oz44Ot44O844OJ5riI44G/44Gu57eP44OQ44Kk44OI5pWwCiAgICBAUHVibGlzaGVkIHZhciBkb3dubG9hZGVkQnl0ZXM6IEludDY0ID0gMAogICAgLy8vIOWFqOODouODh+ODq+ODleOCoeOCpOODq+OBrue3j+ODkOOCpOODiOaVsAogICAgQFB1Ymxpc2hlZCB2YXIgdG90YWxCeXRlczogSW50NjQgPSAwCiAgICAvLy8g44OA44Km44Oz44Ot44O844OJ5a6M5LqG5b6M44Gu44Oi44OH44Or5qC857SN44OH44Kj44Os44Kv44OI44OqCiAgICBAUHVibGlzaGVkIHZhciBtb2RlbERpcmVjdG9yeTogVVJMPwogICAgLy8vIOePvuWcqOODgOOCpuODs+ODreODvOODieS4reOBruODleOCoeOCpOODq+WQjQogICAgQFB1Ymxpc2hlZCB2YXIgY3VycmVudEZpbGVOYW1lOiBTdHJpbmcgPSAiIgoKICAgIHByaXZhdGUgc3RhdGljIGxldCBhcGlVUkxTdHJpbmcgPQogICAgICAgICJodHRwczovL2h1Z2dpbmdmYWNlLmNvL2FwaS9tb2RlbHMvc2hpbm1lZ2FtaWJvc29uL0lua2xpbmctMi1NaW5pLUxvb2tBdE15UXVhbnQtMy45LTUuNkdCP2Jsb2JzPXRydWUiCiAgICBwcml2YXRlIHN0YXRpYyBsZXQgcmVzb2x2ZUJhc2VVUkxTdHJpbmcgPQogICAgICAgICJodHRwczovL2h1Z2dpbmdmYWNlLmNvL3NoaW5tZWdhbWlib3Nvbi9JbmtsaW5nLTItTWluaS1Mb29rQXRNeVF1YW50LTMuOS01LjZHQi9yZXNvbHZlL21haW4vIgogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IGV4Y2x1ZGVkRmlsZXM6IFNldDxTdHJpbmc+ID0gWyIuZ2l0YXR0cmlidXRlcyIsICJSRUFETUUubWQiXQoKICAgIHByaXZhdGUgdmFyIGRvd25sb2FkVGFzazogVGFzazxWb2lkLCBOZXZlcj4/CgogICAgaW5pdCgpIHsKICAgICAgICBjaGVja0V4aXN0aW5nTW9kZWwoKQogICAgfQoKICAgIC8vLyDotbfli5XmmYLjgavml6LlrZjjga7jg6Ljg4fjg6vjg5XjgqHjgqTjg6vjgpLnorroqo3jgZfjgIHjgZnjgbnjgabmj4PjgaPjgabjgYTjgozjgbAgYC5yZWFkeWAg44Gr44GZ44KLCiAgICBmdW5jIGNoZWNrRXhpc3RpbmdNb2RlbCgpIHsKICAgICAgICBndWFyZCBsZXQgcGF0aHMgPSB0cnk/IHN0b3JhZ2VQYXRocygpIGVsc2UgewogICAgICAgICAgICBzdGF0ZSA9IC5ub3REb3dubG9hZGVkCiAgICAgICAgICAgIG1vZGVsRGlyZWN0b3J5ID0gbmlsCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgZ3VhcmQgbGV0IG1hbmlmZXN0RGF0YSA9IHRyeT8gRGF0YShjb250ZW50c09mOiBwYXRocy5tYW5pZmVzdFVSTCksCiAgICAgICAgICAgICAgbGV0IGVudHJpZXMgPSB0cnk/IEpTT05EZWNvZGVyKCkuZGVjb2RlKFtNYW5pZmVzdEVudHJ5XS5zZWxmLCBmcm9tOiBtYW5pZmVzdERhdGEpLAogICAgICAgICAgICAgICFlbnRyaWVzLmlzRW1wdHkgZWxzZSB7CiAgICAgICAgICAgIHN0YXRlID0gLm5vdERvd25sb2FkZWQKICAgICAgICAgICAgbW9kZWxEaXJlY3RvcnkgPSBuaWwKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICAvLyDjg57jg4vjg5Xjgqfjgrnjg4jjgavoqJjovInjgZXjgozjgZ/jgZnjgbnjgabjga7jg5XjgqHjgqTjg6vjgYzlrZjlnKjjgZfjgIHjgrXjgqTjgrrjgYzkuIDoh7TjgZnjgovjgYvnorroqo3jgZnjgosKICAgICAgICBmb3IgZW50cnkgaW4gZW50cmllcyB7CiAgICAgICAgICAgIGd1YXJkIGxldCBkZXN0VVJMID0gdHJ5PyBkZXN0aW5hdGlvblVSTChmb3I6IGVudHJ5LnJmaWxlbmFtZSwgaW46IHBhdGhzLm1vZGVsRGlyKSwKICAgICAgICAgICAgICAgICAgaXNGaWxlQ29tcGxldGUoZW50cnk6IGVudHJ5LCBhdDogZGVzdFVSTCkgZWxzZSB7CiAgICAgICAgICAgICAgICBzdGF0ZSA9IC5ub3REb3dubG9hZGVkCiAgICAgICAgICAgICAgICBtb2RlbERpcmVjdG9yeSA9IG5pbAogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGxldCB0b3RhbCA9IGVudHJpZXMucmVkdWNlKEludDY0KDApKSB7ICQwICsgJDEuc2l6ZSB9CiAgICAgICAgdG90YWxCeXRlcyA9IHRvdGFsCiAgICAgICAgZG93bmxvYWRlZEJ5dGVzID0gdG90YWwKICAgICAgICBtb2RlbERpcmVjdG9yeSA9IHBhdGhzLm1vZGVsRGlyCiAgICAgICAgc3RhdGUgPSAucmVhZHkKICAgIH0KCiAgICAvLy8g44Oi44OH44Or44Gu44OA44Km44Oz44Ot44O844OJ44KS6ZaL5aeL44GZ44KLCiAgICBmdW5jIHN0YXJ0RG93bmxvYWQoKSB7CiAgICAgICAgaWYgY2FzZSAuZG93bmxvYWRpbmcgPSBzdGF0ZSB7IHJldHVybiB9CiAgICAgICAgaWYgY2FzZSAudmVyaWZ5aW5nID0gc3RhdGUgeyByZXR1cm4gfQoKICAgICAgICBkb3dubG9hZFRhc2s/LmNhbmNlbCgpCiAgICAgICAgZG93bmxvYWRUYXNrID0gVGFzayB7IFt3ZWFrIHNlbGZdIGluCiAgICAgICAgICAgIGF3YWl0IHNlbGY/LnBlcmZvcm1Eb3dubG9hZCgpCiAgICAgICAgfQogICAgfQoKICAgIC8vLyDjg63jg7zjgqvjg6vjgavkv53lrZjjgZXjgozjgZ/jg6Ljg4fjg6vjg5XjgqHjgqTjg6vjgajjg57jg4vjg5Xjgqfjgrnjg4jjgpLliYrpmaTjgZnjgosKICAgIGZ1bmMgZGVsZXRlTW9kZWwoKSB7CiAgICAgICAgZG93bmxvYWRUYXNrPy5jYW5jZWwoKQogICAgICAgIGRvd25sb2FkVGFzayA9IG5pbAoKICAgICAgICBkbyB7CiAgICAgICAgICAgIGxldCBwYXRocyA9IHRyeSBzdG9yYWdlUGF0aHMoKQogICAgICAgICAgICBsZXQgZmlsZU1hbmFnZXIgPSBGaWxlTWFuYWdlci5kZWZhdWx0CiAgICAgICAgICAgIGlmIGZpbGVNYW5hZ2VyLmZpbGVFeGlzdHMoYXRQYXRoOiBwYXRocy5tb2RlbERpci5wYXRoKSB7CiAgICAgICAgICAgICAgICB0cnkgZmlsZU1hbmFnZXIucmVtb3ZlSXRlbShhdDogcGF0aHMubW9kZWxEaXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgZmlsZU1hbmFnZXIuZmlsZUV4aXN0cyhhdFBhdGg6IHBhdGhzLm1hbmlmZXN0VVJMLnBhdGgpIHsKICAgICAgICAgICAgICAgIHRyeSBmaWxlTWFuYWdlci5yZW1vdmVJdGVtKGF0OiBwYXRocy5tYW5pZmVzdFVSTCkKICAgICAgICAgICAgfQogICAgICAgICAgICBtb2RlbERpcmVjdG9yeSA9IG5pbAogICAgICAgICAgICBkb3dubG9hZGVkQnl0ZXMgPSAwCiAgICAgICAgICAgIHRvdGFsQnl0ZXMgPSAwCiAgICAgICAgICAgIGN1cnJlbnRGaWxlTmFtZSA9ICIiCiAgICAgICAgICAgIHN0YXRlID0gLm5vdERvd25sb2FkZWQKICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgICAgc3RhdGUgPSAuZmFpbGVkKCLjg6Ljg4fjg6vjga7liYrpmaTjgavlpLHmlZfjgZfjgb7jgZfjgZ86IFwoZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pIikKICAgICAgICB9CiAgICB9CgogICAgLy8gTUFSSzogLSDjg4Djgqbjg7Pjg63jg7zjg4nlh6bnkIYKCiAgICBwcml2YXRlIGZ1bmMgcGVyZm9ybURvd25sb2FkKCkgYXN5bmMgewogICAgICAgIHN0YXRlID0gLmRvd25sb2FkaW5nKDApCiAgICAgICAgZG93bmxvYWRlZEJ5dGVzID0gMAogICAgICAgIHRvdGFsQnl0ZXMgPSAwCiAgICAgICAgY3VycmVudEZpbGVOYW1lID0gIiIKICAgICAgICBtb2RlbERpcmVjdG9yeSA9IG5pbAoKICAgICAgICBkbyB7CiAgICAgICAgICAgIGxldCBwYXRocyA9IHRyeSBzdG9yYWdlUGF0aHMoKQogICAgICAgICAgICBsZXQgZmlsZU1hbmFnZXIgPSBGaWxlTWFuYWdlci5kZWZhdWx0CiAgICAgICAgICAgIHRyeSBmaWxlTWFuYWdlci5jcmVhdGVEaXJlY3RvcnkoYXQ6IHBhdGhzLm1vZGVsRGlyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCgogICAgICAgICAgICAvLyAxLiBIdWdnaW5nIEZhY2UgQVBJIOOBi+OCieODleOCoeOCpOODq+S4gOimp+OBqOOCteOCpOOCuuOCkuWPluW+l+OBmeOCiwogICAgICAgICAgICBndWFyZCBsZXQgYXBpVVJMID0gVVJMKHN0cmluZzogU2VsZi5hcGlVUkxTdHJpbmcpLAogICAgICAgICAgICAgICAgICBsZXQgcmVzb2x2ZUJhc2VVUkwgPSBVUkwoc3RyaW5nOiBTZWxmLnJlc29sdmVCYXNlVVJMU3RyaW5nKSBlbHNlIHsKICAgICAgICAgICAgICAgIHRocm93IE1vZGVsU3RvcmVFcnJvci5pbnZhbGlkVVJMCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGxldCAoZGF0YSwgcmVzcG9uc2UpID0gdHJ5IGF3YWl0IFVSTFNlc3Npb24uc2hhcmVkLmRhdGEoZnJvbTogYXBpVVJMKQogICAgICAgICAgICBpZiBsZXQgaHR0cFJlc3BvbnNlID0gcmVzcG9uc2UgYXM/IEhUVFBVUkxSZXNwb25zZSwKICAgICAgICAgICAgICAgISgyMDAuLjwzMDApLmNvbnRhaW5zKGh0dHBSZXNwb25zZS5zdGF0dXNDb2RlKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBNb2RlbFN0b3JlRXJyb3IuaHR0cEVycm9yKHN0YXR1c0NvZGU6IGh0dHBSZXNwb25zZS5zdGF0dXNDb2RlKQogICAgICAgICAgICB9CgogICAgICAgICAgICBsZXQgbW9kZWxJbmZvID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKEhGTW9kZWxJbmZvLnNlbGYsIGZyb206IGRhdGEpCiAgICAgICAgICAgIGxldCBlbnRyaWVzOiBbTWFuaWZlc3RFbnRyeV0gPSBtb2RlbEluZm8uc2libGluZ3MuY29tcGFjdE1hcCB7IHNpYmxpbmcgaW4KICAgICAgICAgICAgICAgIGxldCBuYW1lID0gc2libGluZy5yZmlsZW5hbWUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXNBbmROZXdsaW5lcykKICAgICAgICAgICAgICAgIGd1YXJkICFuYW1lLmlzRW1wdHksICFTZWxmLmV4Y2x1ZGVkRmlsZXMuY29udGFpbnMobmFtZSkgZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIG5pbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIE1hbmlmZXN0RW50cnkocmZpbGVuYW1lOiBuYW1lLCBzaXplOiBzaWJsaW5nLmV4cGVjdGVkU2l6ZSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZ3VhcmQgIWVudHJpZXMuaXNFbXB0eSBlbHNlIHsKICAgICAgICAgICAgICAgIHRocm93IE1vZGVsU3RvcmVFcnJvci5lbXB0eUZpbGVMaXN0CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGxldCB0b3RhbCA9IGVudHJpZXMucmVkdWNlKEludDY0KDApKSB7ICQwICsgJDEuc2l6ZSB9CiAgICAgICAgICAgIHRvdGFsQnl0ZXMgPSB0b3RhbAoKICAgICAgICAgICAgLy8g5pei44Gr44K144Kk44K65LiA6Ie044Gn5a2Y5Zyo44GZ44KL44OV44Kh44Kk44Or44Gu44OQ44Kk44OI5pWw44KS5YWI44Gr6ZuG6KiI44GZ44KLCiAgICAgICAgICAgIHZhciBjb21wbGV0ZWRCeXRlczogSW50NjQgPSAwCiAgICAgICAgICAgIHZhciBwZW5kaW5nRW50cmllczogWyhlbnRyeTogTWFuaWZlc3RFbnRyeSwgZGVzdGluYXRpb25VUkw6IFVSTCldID0gW10KCiAgICAgICAgICAgIGZvciBlbnRyeSBpbiBlbnRyaWVzIHsKICAgICAgICAgICAgICAgIGxldCBkZXN0VVJMID0gdHJ5IGRlc3RpbmF0aW9uVVJMKGZvcjogZW50cnkucmZpbGVuYW1lLCBpbjogcGF0aHMubW9kZWxEaXIpCiAgICAgICAgICAgICAgICBpZiBpc0ZpbGVDb21wbGV0ZShlbnRyeTogZW50cnksIGF0OiBkZXN0VVJMKSB7CiAgICAgICAgICAgICAgICAgICAgY29tcGxldGVkQnl0ZXMgKz0gZW50cnkuc2l6ZQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBwZW5kaW5nRW50cmllcy5hcHBlbmQoKGVudHJ5LCBkZXN0VVJMKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgdXBkYXRlUHJvZ3Jlc3MocmVjZWl2ZWQ6IGNvbXBsZXRlZEJ5dGVzLCB0b3RhbDogdG90YWwpCgogICAgICAgICAgICAvLyAyLiDkuI3otrPjg5XjgqHjgqTjg6vjgpLpoIbnlarjgavjg4Djgqbjg7Pjg63jg7zjg4njgZnjgosKICAgICAgICAgICAgZm9yIGl0ZW0gaW4gcGVuZGluZ0VudHJpZXMgewogICAgICAgICAgICAgICAgdHJ5IFRhc2suY2hlY2tDYW5jZWxsYXRpb24oKQoKICAgICAgICAgICAgICAgIGN1cnJlbnRGaWxlTmFtZSA9IGl0ZW0uZW50cnkucmZpbGVuYW1lCiAgICAgICAgICAgICAgICBsZXQgZmlsZVVSTCA9IHJlc29sdmVCYXNlVVJMLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoaXRlbS5lbnRyeS5yZmlsZW5hbWUpCiAgICAgICAgICAgICAgICBsZXQgYmFzZUNvbXBsZXRlZCA9IGNvbXBsZXRlZEJ5dGVzCiAgICAgICAgICAgICAgICBsZXQgZXhwZWN0ZWRGaWxlU2l6ZSA9IGl0ZW0uZW50cnkuc2l6ZQoKICAgICAgICAgICAgICAgIGxldCBkb3dubG9hZGVyID0gRmlsZURvd25sb2FkZXIoZGVzdGluYXRpb25VUkw6IGl0ZW0uZGVzdGluYXRpb25VUkwpIHsgW3dlYWsgc2VsZl0gd3JpdHRlbiBpbgogICAgICAgICAgICAgICAgICAgIGxldCBjbGFtcGVkV3JpdHRlbiA9IGV4cGVjdGVkRmlsZVNpemUgPiAwID8gbWluKHdyaXR0ZW4sIGV4cGVjdGVkRmlsZVNpemUpIDogd3JpdHRlbgogICAgICAgICAgICAgICAgICAgIGxldCBjdXJyZW50VG90YWwgPSBiYXNlQ29tcGxldGVkICsgY2xhbXBlZFdyaXR0ZW4KICAgICAgICAgICAgICAgICAgICBUYXNrIHsgQE1haW5BY3RvciBbd2VhayBzZWxmXSBpbgogICAgICAgICAgICAgICAgICAgICAgICBzZWxmPy51cGRhdGVQcm9ncmVzcyhyZWNlaXZlZDogY3VycmVudFRvdGFsLCB0b3RhbDogdG90YWwpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHRyeSBhd2FpdCBkb3dubG9hZGVyLmRvd25sb2FkKGZyb206IGZpbGVVUkwpCgogICAgICAgICAgICAgICAgbGV0IGFjdHVhbFNpemUgPSBsb2NhbEZpbGVTaXplKGF0OiBpdGVtLmRlc3RpbmF0aW9uVVJMKSA/PyBleHBlY3RlZEZpbGVTaXplCiAgICAgICAgICAgICAgICBjb21wbGV0ZWRCeXRlcyArPSBleHBlY3RlZEZpbGVTaXplID4gMCA/IGV4cGVjdGVkRmlsZVNpemUgOiBhY3R1YWxTaXplCiAgICAgICAgICAgICAgICB1cGRhdGVQcm9ncmVzcyhyZWNlaXZlZDogY29tcGxldGVkQnl0ZXMsIHRvdGFsOiB0b3RhbCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gMy4g5YWo44OV44Kh44Kk44Or44Gu5a2Y5Zyo44Go44K144Kk44K644KS5qSc6Ki844GZ44KLCiAgICAgICAgICAgIHN0YXRlID0gLnZlcmlmeWluZwogICAgICAgICAgICBjdXJyZW50RmlsZU5hbWUgPSAiIgoKICAgICAgICAgICAgZm9yIGVudHJ5IGluIGVudHJpZXMgewogICAgICAgICAgICAgICAgdHJ5IFRhc2suY2hlY2tDYW5jZWxsYXRpb24oKQogICAgICAgICAgICAgICAgbGV0IGRlc3RVUkwgPSB0cnkgZGVzdGluYXRpb25VUkwoZm9yOiBlbnRyeS5yZmlsZW5hbWUsIGluOiBwYXRocy5tb2RlbERpcikKICAgICAgICAgICAgICAgIGd1YXJkIGlzRmlsZUNvbXBsZXRlKGVudHJ5OiBlbnRyeSwgYXQ6IGRlc3RVUkwpIGVsc2UgewogICAgICAgICAgICAgICAgICAgIHRocm93IE1vZGVsU3RvcmVFcnJvci52ZXJpZmljYXRpb25GYWlsZWQoZW50cnkucmZpbGVuYW1lKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyDmpJzoqLzpgJrpgY7lvozjgavjg57jg4vjg5Xjgqfjgrnjg4jjgpLkv53lrZjjgZfjgabmrKHlm57otbfli5XmmYLjgavljbPluqfjgavnorroqo3jgafjgY3jgovjgojjgYbjgavjgZnjgosKICAgICAgICAgICAgbGV0IG1hbmlmZXN0RGF0YSA9IHRyeSBKU09ORW5jb2RlcigpLmVuY29kZShlbnRyaWVzKQogICAgICAgICAgICB0cnkgbWFuaWZlc3REYXRhLndyaXRlKHRvOiBwYXRocy5tYW5pZmVzdFVSTCwgb3B0aW9uczogLmF0b21pYykKCiAgICAgICAgICAgIGRvd25sb2FkZWRCeXRlcyA9IHRvdGFsCiAgICAgICAgICAgIG1vZGVsRGlyZWN0b3J5ID0gcGF0aHMubW9kZWxEaXIKICAgICAgICAgICAgc3RhdGUgPSAucmVhZHkKICAgICAgICB9IGNhdGNoIGlzIENhbmNlbGxhdGlvbkVycm9yIHsKICAgICAgICAgICAgY3VycmVudEZpbGVOYW1lID0gIiIKICAgICAgICAgICAgc3RhdGUgPSAubm90RG93bmxvYWRlZAogICAgICAgIH0gY2F0Y2ggbGV0IHVybEVycm9yIGFzIFVSTEVycm9yIHdoZXJlIHVybEVycm9yLmNvZGUgPT0gLmNhbmNlbGxlZCB7CiAgICAgICAgICAgIGN1cnJlbnRGaWxlTmFtZSA9ICIiCiAgICAgICAgICAgIHN0YXRlID0gLm5vdERvd25sb2FkZWQKICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgICAgY3VycmVudEZpbGVOYW1lID0gIiIKICAgICAgICAgICAgc3RhdGUgPSAuZmFpbGVkKGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgdXBkYXRlUHJvZ3Jlc3MocmVjZWl2ZWQ6IEludDY0LCB0b3RhbDogSW50NjQpIHsKICAgICAgICBsZXQgY2xhbXBlZFJlY2VpdmVkID0gdG90YWwgPiAwID8gbWluKHJlY2VpdmVkLCB0b3RhbCkgOiByZWNlaXZlZAogICAgICAgIGRvd25sb2FkZWRCeXRlcyA9IGNsYW1wZWRSZWNlaXZlZAogICAgICAgIGxldCBmcmFjdGlvbiA9IHRvdGFsID4gMCA/IERvdWJsZShjbGFtcGVkUmVjZWl2ZWQpIC8gRG91YmxlKHRvdGFsKSA6IDAKICAgICAgICBzdGF0ZSA9IC5kb3dubG9hZGluZyhtaW4obWF4KGZyYWN0aW9uLCAwKSwgMSkpCiAgICB9CgogICAgLy8gTUFSSzogLSDjg5XjgqHjgqTjg6vjgrfjgrnjg4bjg6Doo5zliqkKCiAgICBwcml2YXRlIHN0cnVjdCBTdG9yYWdlUGF0aHMgewogICAgICAgIGxldCBiYXNlRGlyOiBVUkwKICAgICAgICBsZXQgbW9kZWxEaXI6IFVSTAogICAgICAgIGxldCBtYW5pZmVzdFVSTDogVVJMCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIHN0b3JhZ2VQYXRocygpIHRocm93cyAtPiBTdG9yYWdlUGF0aHMgewogICAgICAgIGxldCBhcHBTdXBwb3J0ID0gdHJ5IEZpbGVNYW5hZ2VyLmRlZmF1bHQudXJsKAogICAgICAgICAgICBmb3I6IC5hcHBsaWNhdGlvblN1cHBvcnREaXJlY3RvcnksCiAgICAgICAgICAgIGluOiAudXNlckRvbWFpbk1hc2ssCiAgICAgICAgICAgIGFwcHJvcHJpYXRlRm9yOiBuaWwsCiAgICAgICAgICAgIGNyZWF0ZTogdHJ1ZQogICAgICAgICkKICAgICAgICBsZXQgYmFzZURpciA9IGFwcFN1cHBvcnQuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiTEFNUUNoYXQiLCBpc0RpcmVjdG9yeTogdHJ1ZSkKICAgICAgICBsZXQgbW9kZWxEaXIgPSBiYXNlRGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoIk1vZGVsIiwgaXNEaXJlY3Rvcnk6IHRydWUpCiAgICAgICAgbGV0IG1hbmlmZXN0VVJMID0gYmFzZURpci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJtYW5pZmVzdC5qc29uIiwgaXNEaXJlY3Rvcnk6IGZhbHNlKQogICAgICAgIHJldHVybiBTdG9yYWdlUGF0aHMoYmFzZURpcjogYmFzZURpciwgbW9kZWxEaXI6IG1vZGVsRGlyLCBtYW5pZmVzdFVSTDogbWFuaWZlc3RVUkwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGRlc3RpbmF0aW9uVVJMKGZvciByZmlsZW5hbWU6IFN0cmluZywgaW4gbW9kZWxEaXI6IFVSTCkgdGhyb3dzIC0+IFVSTCB7CiAgICAgICAgbGV0IG5vcm1hbGl6ZWRCYXNlID0gbW9kZWxEaXIuc3RhbmRhcmRpemVkRmlsZVVSTC5wYXRoCiAgICAgICAgbGV0IGNhbmRpZGF0ZSA9IG1vZGVsRGlyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQocmZpbGVuYW1lKS5zdGFuZGFyZGl6ZWRGaWxlVVJMCiAgICAgICAgZ3VhcmQgY2FuZGlkYXRlLnBhdGguaGFzUHJlZml4KG5vcm1hbGl6ZWRCYXNlICsgIi8iKSBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgTW9kZWxTdG9yZUVycm9yLmludmFsaWRGaWxlTmFtZShyZmlsZW5hbWUpCiAgICAgICAgfQogICAgICAgIHJldHVybiBjYW5kaWRhdGUKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgbG9jYWxGaWxlU2l6ZShhdCB1cmw6IFVSTCkgLT4gSW50NjQ/IHsKICAgICAgICBndWFyZCBGaWxlTWFuYWdlci5kZWZhdWx0LmZpbGVFeGlzdHMoYXRQYXRoOiB1cmwucGF0aCkgZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBuaWwKICAgICAgICB9CiAgICAgICAgZ3VhcmQgbGV0IGF0dHJpYnV0ZXMgPSB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQuYXR0cmlidXRlc09mSXRlbShhdFBhdGg6IHVybC5wYXRoKSwKICAgICAgICAgICAgICBsZXQgc2l6ZU51bWJlciA9IGF0dHJpYnV0ZXNbLnNpemVdIGFzPyBOU051bWJlciBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIG5pbAogICAgICAgIH0KICAgICAgICByZXR1cm4gc2l6ZU51bWJlci5pbnQ2NFZhbHVlCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGlzRmlsZUNvbXBsZXRlKGVudHJ5OiBNYW5pZmVzdEVudHJ5LCBhdCB1cmw6IFVSTCkgLT4gQm9vbCB7CiAgICAgICAgZ3VhcmQgbGV0IGV4aXN0aW5nU2l6ZSA9IGxvY2FsRmlsZVNpemUoYXQ6IHVybCkgZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBpZiBlbnRyeS5zaXplID4gMCB7CiAgICAgICAgICAgIHJldHVybiBleGlzdGluZ1NpemUgPT0gZW50cnkuc2l6ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQp9CgovLyBNQVJLOiAtIOWGhemDqOWei+Wumue+qQoKcHJpdmF0ZSBzdHJ1Y3QgSEZNb2RlbEluZm86IERlY29kYWJsZSB7CiAgICBsZXQgc2libGluZ3M6IFtIRlNpYmxpbmddCn0KCnByaXZhdGUgc3RydWN0IEhGU2libGluZzogRGVjb2RhYmxlIHsKICAgIHN0cnVjdCBMRlNJbmZvOiBEZWNvZGFibGUgewogICAgICAgIGxldCBzaXplOiBJbnQ2ND8KICAgIH0KCiAgICBsZXQgcmZpbGVuYW1lOiBTdHJpbmcKICAgIGxldCBzaXplOiBJbnQ2ND8KICAgIGxldCBsZnM6IExGU0luZm8/CgogICAgdmFyIGV4cGVjdGVkU2l6ZTogSW50NjQgewogICAgICAgIHNpemUgPz8gbGZzPy5zaXplID8/IDAKICAgIH0KfQoKcHJpdmF0ZSBzdHJ1Y3QgTWFuaWZlc3RFbnRyeTogQ29kYWJsZSB7CiAgICBsZXQgcmZpbGVuYW1lOiBTdHJpbmcKICAgIGxldCBzaXplOiBJbnQ2NAp9Cgpwcml2YXRlIGVudW0gTW9kZWxTdG9yZUVycm9yOiBMb2NhbGl6ZWRFcnJvciB7CiAgICBjYXNlIGludmFsaWRVUkwKICAgIGNhc2UgZW1wdHlGaWxlTGlzdAogICAgY2FzZSBpbnZhbGlkRmlsZU5hbWUoU3RyaW5nKQogICAgY2FzZSBodHRwRXJyb3Ioc3RhdHVzQ29kZTogSW50KQogICAgY2FzZSB2ZXJpZmljYXRpb25GYWlsZWQoU3RyaW5nKQoKICAgIHZhciBlcnJvckRlc2NyaXB0aW9uOiBTdHJpbmc/IHsKICAgICAgICBzd2l0Y2ggc2VsZiB7CiAgICAgICAgY2FzZSAuaW52YWxpZFVSTDoKICAgICAgICAgICAgcmV0dXJuICLjg4Djgqbjg7Pjg63jg7zjg4lVUkzjga7kvZzmiJDjgavlpLHmlZfjgZfjgb7jgZfjgZ/jgIIiCiAgICAgICAgY2FzZSAuZW1wdHlGaWxlTGlzdDoKICAgICAgICAgICAgcmV0dXJuICLjg6Ljg4fjg6vjg5XjgqHjgqTjg6vjga7kuIDopqfjgpLlj5blvpfjgafjgY3jgb7jgZvjgpPjgafjgZfjgZ/jgIIiCiAgICAgICAgY2FzZSAuaW52YWxpZEZpbGVOYW1lKGxldCBuYW1lKToKICAgICAgICAgICAgcmV0dXJuICLkuI3mraPjgarjg5XjgqHjgqTjg6vlkI3jgYzlkKvjgb7jgozjgabjgYTjgb7jgZk6IFwobmFtZSkiCiAgICAgICAgY2FzZSAuaHR0cEVycm9yKGxldCBzdGF0dXNDb2RlKToKICAgICAgICAgICAgcmV0dXJuICLjgrXjg7zjg5Djg7zjgqjjg6njg7zjgYznmbrnlJ/jgZfjgb7jgZfjgZ/vvIhIVFRQIFwoc3RhdHVzQ29kZSnvvInjgIIiCiAgICAgICAgY2FzZSAudmVyaWZpY2F0aW9uRmFpbGVkKGxldCBuYW1lKToKICAgICAgICAgICAgcmV0dXJuICLjg5XjgqHjgqTjg6vjga7mpJzoqLzjgavlpLHmlZfjgZfjgb7jgZfjgZ86IFwobmFtZSkiCiAgICAgICAgfQogICAgfQp9CgovLy8gMeODleOCoeOCpOODq+OBmuOBpCBVUkxTZXNzaW9uRG93bmxvYWRUYXNrIOOBp+ODgOOCpuODs+ODreODvOODieOBl+OAgeS/neWtmOWFiOOBuOenu+WLleOBmeOCi+ODmOODq+ODkeODvApwcml2YXRlIGZpbmFsIGNsYXNzIEZpbGVEb3dubG9hZGVyOiBOU09iamVjdCwgVVJMU2Vzc2lvbkRvd25sb2FkRGVsZWdhdGUsIEB1bmNoZWNrZWQgU2VuZGFibGUgewogICAgcHJpdmF0ZSBsZXQgZGVzdGluYXRpb25VUkw6IFVSTAogICAgcHJpdmF0ZSBsZXQgb25Qcm9ncmVzczogQFNlbmRhYmxlIChJbnQ2NCkgLT4gVm9pZAogICAgcHJpdmF0ZSBsZXQgbG9jayA9IE5TTG9jaygpCiAgICBwcml2YXRlIHZhciBjb250aW51YXRpb246IENoZWNrZWRDb250aW51YXRpb248Vm9pZCwgRXJyb3I+PwogICAgcHJpdmF0ZSB2YXIgbW92ZUVycm9yOiBFcnJvcj8KICAgIHByaXZhdGUgdmFyIHNlc3Npb246IFVSTFNlc3Npb24/CiAgICBwcml2YXRlIHZhciBhY3RpdmVUYXNrOiBVUkxTZXNzaW9uRG93bmxvYWRUYXNrPwogICAgcHJpdmF0ZSB2YXIgaXNDYW5jZWxsZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgbGFzdFByb2dyZXNzVXBkYXRlID0gRGF0ZS5kaXN0YW50UGFzdAoKICAgIGluaXQoZGVzdGluYXRpb25VUkw6IFVSTCwgb25Qcm9ncmVzczogQGVzY2FwaW5nIEBTZW5kYWJsZSAoSW50NjQpIC0+IFZvaWQpIHsKICAgICAgICBzZWxmLmRlc3RpbmF0aW9uVVJMID0gZGVzdGluYXRpb25VUkwKICAgICAgICBzZWxmLm9uUHJvZ3Jlc3MgPSBvblByb2dyZXNzCiAgICAgICAgc3VwZXIuaW5pdCgpCiAgICB9CgogICAgZnVuYyBkb3dubG9hZChmcm9tIHVybDogVVJMKSBhc3luYyB0aHJvd3MgewogICAgICAgIHRyeSBhd2FpdCB3aXRoVGFza0NhbmNlbGxhdGlvbkhhbmRsZXIgewogICAgICAgICAgICB0cnkgYXdhaXQgd2l0aENoZWNrZWRUaHJvd2luZ0NvbnRpbnVhdGlvbiB7IGNvbnRpbnVhdGlvbiBpbgogICAgICAgICAgICAgICAgbG9jay5sb2NrKCkKICAgICAgICAgICAgICAgIGlmIGlzQ2FuY2VsbGVkIHsKICAgICAgICAgICAgICAgICAgICBsb2NrLnVubG9jaygpCiAgICAgICAgICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZSh0aHJvd2luZzogQ2FuY2VsbGF0aW9uRXJyb3IoKSkKICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBzZWxmLmNvbnRpbnVhdGlvbiA9IGNvbnRpbnVhdGlvbgoKICAgICAgICAgICAgICAgIGxldCBjb25maWcgPSBVUkxTZXNzaW9uQ29uZmlndXJhdGlvbi5kZWZhdWx0CiAgICAgICAgICAgICAgICBjb25maWcudGltZW91dEludGVydmFsRm9yUmVxdWVzdCA9IDYwCiAgICAgICAgICAgICAgICBjb25maWcudGltZW91dEludGVydmFsRm9yUmVzb3VyY2UgPSAzNjAwCgogICAgICAgICAgICAgICAgbGV0IHF1ZXVlID0gT3BlcmF0aW9uUXVldWUoKQogICAgICAgICAgICAgICAgcXVldWUubWF4Q29uY3VycmVudE9wZXJhdGlvbkNvdW50ID0gMQoKICAgICAgICAgICAgICAgIGxldCBzZXNzaW9uID0gVVJMU2Vzc2lvbihjb25maWd1cmF0aW9uOiBjb25maWcsIGRlbGVnYXRlOiBzZWxmLCBkZWxlZ2F0ZVF1ZXVlOiBxdWV1ZSkKICAgICAgICAgICAgICAgIHNlbGYuc2Vzc2lvbiA9IHNlc3Npb24KCiAgICAgICAgICAgICAgICBsZXQgdGFzayA9IHNlc3Npb24uZG93bmxvYWRUYXNrKHdpdGg6IHVybCkKICAgICAgICAgICAgICAgIHNlbGYuYWN0aXZlVGFzayA9IHRhc2sKICAgICAgICAgICAgICAgIGxvY2sudW5sb2NrKCkKCiAgICAgICAgICAgICAgICB0YXNrLnJlc3VtZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9IG9uQ2FuY2VsOiB7CiAgICAgICAgICAgIHNlbGYuY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIGNhbmNlbCgpIHsKICAgICAgICBsb2NrLmxvY2soKQogICAgICAgIGlzQ2FuY2VsbGVkID0gdHJ1ZQogICAgICAgIGxldCB0YXNrID0gYWN0aXZlVGFzawogICAgICAgIGxvY2sudW5sb2NrKCkKICAgICAgICB0YXNrPy5jYW5jZWwoKQogICAgfQoKICAgIGZ1bmMgdXJsU2Vzc2lvbigKICAgICAgICBfIHNlc3Npb246IFVSTFNlc3Npb24sCiAgICAgICAgZG93bmxvYWRUYXNrOiBVUkxTZXNzaW9uRG93bmxvYWRUYXNrLAogICAgICAgIGRpZFdyaXRlRGF0YSBieXRlc1dyaXR0ZW46IEludDY0LAogICAgICAgIHRvdGFsQnl0ZXNXcml0dGVuOiBJbnQ2NCwKICAgICAgICB0b3RhbEJ5dGVzRXhwZWN0ZWRUb1dyaXRlOiBJbnQ2NAogICAgKSB7CiAgICAgICAgbGV0IG5vdyA9IERhdGUoKQogICAgICAgIGlmIG5vdy50aW1lSW50ZXJ2YWxTaW5jZShsYXN0UHJvZ3Jlc3NVcGRhdGUpID49IDAuMSB8fCB0b3RhbEJ5dGVzV3JpdHRlbiA9PSB0b3RhbEJ5dGVzRXhwZWN0ZWRUb1dyaXRlIHsKICAgICAgICAgICAgbGFzdFByb2dyZXNzVXBkYXRlID0gbm93CiAgICAgICAgICAgIG9uUHJvZ3Jlc3ModG90YWxCeXRlc1dyaXR0ZW4pCiAgICAgICAgfQogICAgfQoKICAgIGZ1bmMgdXJsU2Vzc2lvbigKICAgICAgICBfIHNlc3Npb246IFVSTFNlc3Npb24sCiAgICAgICAgZG93bmxvYWRUYXNrOiBVUkxTZXNzaW9uRG93bmxvYWRUYXNrLAogICAgICAgIGRpZEZpbmlzaERvd25sb2FkaW5nVG8gbG9jYXRpb246IFVSTAogICAgKSB7CiAgICAgICAgaWYgbGV0IGh0dHBSZXNwb25zZSA9IGRvd25sb2FkVGFzay5yZXNwb25zZSBhcz8gSFRUUFVSTFJlc3BvbnNlLAogICAgICAgICAgICEoMjAwLi48MzAwKS5jb250YWlucyhodHRwUmVzcG9uc2Uuc3RhdHVzQ29kZSkgewogICAgICAgICAgICBtb3ZlRXJyb3IgPSBNb2RlbFN0b3JlRXJyb3IuaHR0cEVycm9yKHN0YXR1c0NvZGU6IGh0dHBSZXNwb25zZS5zdGF0dXNDb2RlKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIC8vIOS4gOaZguODleOCoeOCpOODq+OBr+OBk+OBruOCs+ODvOODq+ODkOODg+OCr+e1guS6huW+jOOBq+WJiumZpOOBleOCjOOCi+OBn+OCgeWQjOacn+eahOOBq+enu+WLleOBmeOCiwogICAgICAgIGxldCBmaWxlTWFuYWdlciA9IEZpbGVNYW5hZ2VyLmRlZmF1bHQKICAgICAgICBkbyB7CiAgICAgICAgICAgIGxldCBwYXJlbnREaXIgPSBkZXN0aW5hdGlvblVSTC5kZWxldGluZ0xhc3RQYXRoQ29tcG9uZW50KCkKICAgICAgICAgICAgdHJ5IGZpbGVNYW5hZ2VyLmNyZWF0ZURpcmVjdG9yeShhdDogcGFyZW50RGlyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpCiAgICAgICAgICAgIGlmIGZpbGVNYW5hZ2VyLmZpbGVFeGlzdHMoYXRQYXRoOiBkZXN0aW5hdGlvblVSTC5wYXRoKSB7CiAgICAgICAgICAgICAgICB0cnkgZmlsZU1hbmFnZXIucmVtb3ZlSXRlbShhdDogZGVzdGluYXRpb25VUkwpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IGZpbGVNYW5hZ2VyLm1vdmVJdGVtKGF0OiBsb2NhdGlvbiwgdG86IGRlc3RpbmF0aW9uVVJMKQogICAgICAgIH0gY2F0Y2ggewogICAgICAgICAgICBtb3ZlRXJyb3IgPSBlcnJvcgogICAgICAgIH0KICAgIH0KCiAgICBmdW5jIHVybFNlc3Npb24oCiAgICAgICAgXyBzZXNzaW9uOiBVUkxTZXNzaW9uLAogICAgICAgIHRhc2s6IFVSTFNlc3Npb25UYXNrLAogICAgICAgIGRpZENvbXBsZXRlV2l0aEVycm9yIGVycm9yOiBFcnJvcj8KICAgICkgewogICAgICAgIGRlZmVyIHsKICAgICAgICAgICAgc2Vzc2lvbi5maW5pc2hUYXNrc0FuZEludmFsaWRhdGUoKQogICAgICAgICAgICBsb2NrLmxvY2soKQogICAgICAgICAgICBzZWxmLnNlc3Npb24gPSBuaWwKICAgICAgICAgICAgc2VsZi5hY3RpdmVUYXNrID0gbmlsCiAgICAgICAgICAgIGxvY2sudW5sb2NrKCkKICAgICAgICB9CgogICAgICAgIGxvY2subG9jaygpCiAgICAgICAgbGV0IGNvbnRpbnVhdGlvbiA9IHNlbGYuY29udGludWF0aW9uCiAgICAgICAgc2VsZi5jb250aW51YXRpb24gPSBuaWwKICAgICAgICBsZXQgY2FuY2VsbGVkID0gc2VsZi5pc0NhbmNlbGxlZAogICAgICAgIGxvY2sudW5sb2NrKCkKCiAgICAgICAgZ3VhcmQgbGV0IGNvbnRpbnVhdGlvbiBlbHNlIHsgcmV0dXJuIH0KCiAgICAgICAgaWYgY2FuY2VsbGVkIHsKICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZSh0aHJvd2luZzogQ2FuY2VsbGF0aW9uRXJyb3IoKSkKICAgICAgICB9IGVsc2UgaWYgbGV0IGVycm9yIHsKICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZSh0aHJvd2luZzogZXJyb3IpCiAgICAgICAgfSBlbHNlIGlmIGxldCBtb3ZlRXJyb3IgewogICAgICAgICAgICBjb250aW51YXRpb24ucmVzdW1lKHRocm93aW5nOiBtb3ZlRXJyb3IpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY29udGludWF0aW9uLnJlc3VtZShyZXR1cm5pbmc6ICgpKQogICAgICAgIH0KICAgIH0KfQo=
+import Combine
+import Foundation
+
+/// モデルファイルのダウンロードとローカル保存状態を管理するストア
+@MainActor
+final class ModelStore: ObservableObject {
+    /// モデルの準備状態
+    enum State: Equatable {
+        case notDownloaded
+        case downloading(Double)
+        case verifying
+        case ready
+        case failed(String)
+    }
+
+    @Published var state: State = .notDownloaded
+    /// ダウンロード済みの総バイト数
+    @Published var downloadedBytes: Int64 = 0
+    /// 全モデルファイルの総バイト数
+    @Published var totalBytes: Int64 = 0
+    /// ダウンロード完了後のモデル格納ディレクトリ
+    @Published var modelDirectory: URL?
+    /// 現在ダウンロード中のファイル名
+    @Published var currentFileName: String = ""
+
+    private static let apiURLString =
+        "https://huggingface.co/api/models/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB?blobs=true"
+    private static let resolveBaseURLString =
+        "https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-3.9-5.6GB/resolve/main/"
+    private static let excludedFiles: Set<String> = [".gitattributes", "README.md"]
+
+    private var downloadTask: Task<Void, Never>?
+
+    init() {
+        checkExistingModel()
+    }
+
+    /// 起動時に既存のモデルファイルを確認し、すべて揃っていれば `.ready` にする
+    func checkExistingModel() {
+        guard let paths = try? storagePaths() else {
+            state = .notDownloaded
+            modelDirectory = nil
+            return
+        }
+
+        guard let manifestData = try? Data(contentsOf: paths.manifestURL),
+              let entries = try? JSONDecoder().decode([ManifestEntry].self, from: manifestData),
+              !entries.isEmpty else {
+            state = .notDownloaded
+            modelDirectory = nil
+            return
+        }
+
+        // マニフェストに記載されたすべてのファイルが存在し、サイズが一致するか確認する
+        for entry in entries {
+            guard let destURL = try? destinationURL(for: entry.rfilename, in: paths.modelDir),
+                  isFileComplete(entry: entry, at: destURL) else {
+                state = .notDownloaded
+                modelDirectory = nil
+                return
+            }
+        }
+
+        let total = entries.reduce(Int64(0)) { $0 + $1.size }
+        totalBytes = total
+        downloadedBytes = total
+        modelDirectory = paths.modelDir
+        state = .ready
+    }
+
+    /// モデルのダウンロードを開始する
+    func startDownload() {
+        if case .downloading = state { return }
+        if case .verifying = state { return }
+
+        downloadTask?.cancel()
+        downloadTask = Task { [weak self] in
+            await self?.performDownload()
+        }
+    }
+
+    /// ローカルに保存されたモデルファイルとマニフェストを削除する
+    func deleteModel() {
+        downloadTask?.cancel()
+        downloadTask = nil
+
+        do {
+            let paths = try storagePaths()
+            let fileManager = FileManager.default
+            if fileManager.fileExists(atPath: paths.modelDir.path) {
+                try fileManager.removeItem(at: paths.modelDir)
+            }
+            if fileManager.fileExists(atPath: paths.manifestURL.path) {
+                try fileManager.removeItem(at: paths.manifestURL)
+            }
+            modelDirectory = nil
+            downloadedBytes = 0
+            totalBytes = 0
+            currentFileName = ""
+            state = .notDownloaded
+        } catch {
+            state = .failed("モデルの削除に失敗しました: \(error.localizedDescription)")
+        }
+    }
+
+    // MARK: - ダウンロード処理
+
+    private func performDownload() async {
+        state = .downloading(0)
+        downloadedBytes = 0
+        totalBytes = 0
+        currentFileName = ""
+        modelDirectory = nil
+
+        do {
+            let paths = try storagePaths()
+            let fileManager = FileManager.default
+            try fileManager.createDirectory(at: paths.modelDir, withIntermediateDirectories: true)
+
+            // 1. Hugging Face API からファイル一覧とサイズを取得する
+            guard let apiURL = URL(string: Self.apiURLString),
+                  let resolveBaseURL = URL(string: Self.resolveBaseURLString) else {
+                throw ModelStoreError.invalidURL
+            }
+
+            let (data, response) = try await URLSession.shared.data(from: apiURL)
+            if let httpResponse = response as? HTTPURLResponse,
+               !(200..<300).contains(httpResponse.statusCode) {
+                throw ModelStoreError.httpError(statusCode: httpResponse.statusCode)
+            }
+
+            let modelInfo = try JSONDecoder().decode(HFModelInfo.self, from: data)
+            let entries: [ManifestEntry] = modelInfo.siblings.compactMap { sibling in
+                let name = sibling.rfilename.trimmingCharacters(in: .whitespacesAndNewlines)
+                guard !name.isEmpty, !Self.excludedFiles.contains(name) else {
+                    return nil
+                }
+                return ManifestEntry(rfilename: name, size: sibling.expectedSize)
+            }
+
+            guard !entries.isEmpty else {
+                throw ModelStoreError.emptyFileList
+            }
+
+            let total = entries.reduce(Int64(0)) { $0 + $1.size }
+            totalBytes = total
+
+            // 既にサイズ一致で存在するファイルのバイト数を先に集計する
+            var completedBytes: Int64 = 0
+            var pendingEntries: [(entry: ManifestEntry, destinationURL: URL)] = []
+
+            for entry in entries {
+                let destURL = try destinationURL(for: entry.rfilename, in: paths.modelDir)
+                if isFileComplete(entry: entry, at: destURL) {
+                    completedBytes += entry.size
+                } else {
+                    pendingEntries.append((entry, destURL))
+                }
+            }
+
+            updateProgress(received: completedBytes, total: total)
+
+            // 2. 不足ファイルを順番にダウンロードする
+            for item in pendingEntries {
+                try Task.checkCancellation()
+
+                currentFileName = item.entry.rfilename
+                let fileURL = resolveBaseURL.appendingPathComponent(item.entry.rfilename)
+                let baseCompleted = completedBytes
+                let expectedFileSize = item.entry.size
+
+                let downloader = FileDownloader(destinationURL: item.destinationURL) { [weak self] written in
+                    let clampedWritten = expectedFileSize > 0 ? min(written, expectedFileSize) : written
+                    let currentTotal = baseCompleted + clampedWritten
+                    Task { @MainActor [weak self] in
+                        self?.updateProgress(received: currentTotal, total: total)
+                    }
+                }
+
+                try await downloader.download(from: fileURL)
+
+                let actualSize = localFileSize(at: item.destinationURL) ?? expectedFileSize
+                completedBytes += expectedFileSize > 0 ? expectedFileSize : actualSize
+                updateProgress(received: completedBytes, total: total)
+            }
+
+            // 3. 全ファイルの存在とサイズを検証する
+            state = .verifying
+            currentFileName = ""
+
+            for entry in entries {
+                try Task.checkCancellation()
+                let destURL = try destinationURL(for: entry.rfilename, in: paths.modelDir)
+                guard isFileComplete(entry: entry, at: destURL) else {
+                    throw ModelStoreError.verificationFailed(entry.rfilename)
+                }
+            }
+
+            // 検証通過後にマニフェストを保存して次回起動時に即座に確認できるようにする
+            let manifestData = try JSONEncoder().encode(entries)
+            try manifestData.write(to: paths.manifestURL, options: .atomic)
+
+            downloadedBytes = total
+            modelDirectory = paths.modelDir
+            state = .ready
+        } catch is CancellationError {
+            currentFileName = ""
+            state = .notDownloaded
+        } catch let urlError as URLError where urlError.code == .cancelled {
+            currentFileName = ""
+            state = .notDownloaded
+        } catch {
+            currentFileName = ""
+            state = .failed(error.localizedDescription)
+        }
+    }
+
+    private func updateProgress(received: Int64, total: Int64) {
+        let clampedReceived = total > 0 ? min(received, total) : received
+        downloadedBytes = clampedReceived
+        let fraction = total > 0 ? Double(clampedReceived) / Double(total) : 0
+        state = .downloading(min(max(fraction, 0), 1))
+    }
+
+    // MARK: - ファイルシステム補助
+
+    private struct StoragePaths {
+        let baseDir: URL
+        let modelDir: URL
+        let manifestURL: URL
+    }
+
+    private func storagePaths() throws -> StoragePaths {
+        let appSupport = try FileManager.default.url(
+            for: .applicationSupportDirectory,
+            in: .userDomainMask,
+            appropriateFor: nil,
+            create: true
+        )
+        let baseDir = appSupport.appendingPathComponent("LAMQChat", isDirectory: true)
+        let modelDir = baseDir.appendingPathComponent("Model", isDirectory: true)
+        let manifestURL = baseDir.appendingPathComponent("manifest.json", isDirectory: false)
+        return StoragePaths(baseDir: baseDir, modelDir: modelDir, manifestURL: manifestURL)
+    }
+
+    private func destinationURL(for rfilename: String, in modelDir: URL) throws -> URL {
+        let normalizedBase = modelDir.standardizedFileURL.path
+        let candidate = modelDir.appendingPathComponent(rfilename).standardizedFileURL
+        guard candidate.path.hasPrefix(normalizedBase + "/") else {
+            throw ModelStoreError.invalidFileName(rfilename)
+        }
+        return candidate
+    }
+
+    private func localFileSize(at url: URL) -> Int64? {
+        guard FileManager.default.fileExists(atPath: url.path) else {
+            return nil
+        }
+        guard let attributes = try? FileManager.default.attributesOfItem(atPath: url.path),
+              let sizeNumber = attributes[.size] as? NSNumber else {
+            return nil
+        }
+        return sizeNumber.int64Value
+    }
+
+    private func isFileComplete(entry: ManifestEntry, at url: URL) -> Bool {
+        guard let existingSize = localFileSize(at: url) else {
+            return false
+        }
+        if entry.size > 0 {
+            return existingSize == entry.size
+        }
+        return true
+    }
+}
+
+// MARK: - 内部型定義
+
+private struct HFModelInfo: Decodable {
+    let siblings: [HFSibling]
+}
+
+private struct HFSibling: Decodable {
+    struct LFSInfo: Decodable {
+        let size: Int64?
+    }
+
+    let rfilename: String
+    let size: Int64?
+    let lfs: LFSInfo?
+
+    var expectedSize: Int64 {
+        size ?? lfs?.size ?? 0
+    }
+}
+
+private struct ManifestEntry: Codable {
+    let rfilename: String
+    let size: Int64
+}
+
+private enum ModelStoreError: LocalizedError {
+    case invalidURL
+    case emptyFileList
+    case invalidFileName(String)
+    case httpError(statusCode: Int)
+    case verificationFailed(String)
+
+    var errorDescription: String? {
+        switch self {
+        case .invalidURL:
+            return "ダウンロードURLの作成に失敗しました。"
+        case .emptyFileList:
+            return "モデルファイルの一覧を取得できませんでした。"
+        case .invalidFileName(let name):
+            return "不正なファイル名が含まれています: \(name)"
+        case .httpError(let statusCode):
+            return "サーバーエラーが発生しました（HTTP \(statusCode)）。"
+        case .verificationFailed(let name):
+            return "ファイルの検証に失敗しました: \(name)"
+        }
+    }
+}
+
+/// 1ファイルずつ URLSessionDownloadTask でダウンロードし、保存先へ移動するヘルパー
+private final class FileDownloader: NSObject, URLSessionDownloadDelegate, @unchecked Sendable {
+    private let destinationURL: URL
+    private let onProgress: @Sendable (Int64) -> Void
+    private let lock = NSLock()
+    private var continuation: CheckedContinuation<Void, Error>?
+    private var moveError: Error?
+    private var session: URLSession?
+    private var activeTask: URLSessionDownloadTask?
+    private var isCancelled = false
+    private var lastProgressUpdate = Date.distantPast
+
+    init(destinationURL: URL, onProgress: @escaping @Sendable (Int64) -> Void) {
+        self.destinationURL = destinationURL
+        self.onProgress = onProgress
+        super.init()
+    }
+
+    func download(from url: URL) async throws {
+        try await withTaskCancellationHandler {
+            try await withCheckedThrowingContinuation { continuation in
+                lock.lock()
+                if isCancelled {
+                    lock.unlock()
+                    continuation.resume(throwing: CancellationError())
+                    return
+                }
+
+                self.continuation = continuation
+
+                let config = URLSessionConfiguration.default
+                config.timeoutIntervalForRequest = 60
+                config.timeoutIntervalForResource = 3600
+
+                let queue = OperationQueue()
+                queue.maxConcurrentOperationCount = 1
+
+                let session = URLSession(configuration: config, delegate: self, delegateQueue: queue)
+                self.session = session
+
+                let task = session.downloadTask(with: url)
+                self.activeTask = task
+                lock.unlock()
+
+                task.resume()
+            }
+        } onCancel: {
+            self.cancel()
+        }
+    }
+
+    private func cancel() {
+        lock.lock()
+        isCancelled = true
+        let task = activeTask
+        lock.unlock()
+        task?.cancel()
+    }
+
+    func urlSession(
+        _ session: URLSession,
+        downloadTask: URLSessionDownloadTask,
+        didWriteData bytesWritten: Int64,
+        totalBytesWritten: Int64,
+        totalBytesExpectedToWrite: Int64
+    ) {
+        let now = Date()
+        if now.timeIntervalSince(lastProgressUpdate) >= 0.1 || totalBytesWritten == totalBytesExpectedToWrite {
+            lastProgressUpdate = now
+            onProgress(totalBytesWritten)
+        }
+    }
+
+    func urlSession(
+        _ session: URLSession,
+        downloadTask: URLSessionDownloadTask,
+        didFinishDownloadingTo location: URL
+    ) {
+        if let httpResponse = downloadTask.response as? HTTPURLResponse,
+           !(200..<300).contains(httpResponse.statusCode) {
+            moveError = ModelStoreError.httpError(statusCode: httpResponse.statusCode)
+            return
+        }
+
+        // 一時ファイルはこのコールバック終了後に削除されるため同期的に移動する
+        let fileManager = FileManager.default
+        do {
+            let parentDir = destinationURL.deletingLastPathComponent()
+            try fileManager.createDirectory(at: parentDir, withIntermediateDirectories: true)
+            if fileManager.fileExists(atPath: destinationURL.path) {
+                try fileManager.removeItem(at: destinationURL)
+            }
+            try fileManager.moveItem(at: location, to: destinationURL)
+        } catch {
+            moveError = error
+        }
+    }
+
+    func urlSession(
+        _ session: URLSession,
+        task: URLSessionTask,
+        didCompleteWithError error: Error?
+    ) {
+        defer {
+            session.finishTasksAndInvalidate()
+            lock.lock()
+            self.session = nil
+            self.activeTask = nil
+            lock.unlock()
+        }
+
+        lock.lock()
+        let continuation = self.continuation
+        self.continuation = nil
+        let cancelled = self.isCancelled
+        lock.unlock()
+
+        guard let continuation else { return }
+
+        if cancelled {
+            continuation.resume(throwing: CancellationError())
+        } else if let error {
+            continuation.resume(throwing: error)
+        } else if let moveError {
+            continuation.resume(throwing: moveError)
+        } else {
+            continuation.resume(returning: ())
+        }
+    }
+}
