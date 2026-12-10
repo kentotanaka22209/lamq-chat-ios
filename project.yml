@@ -1,1 +1,39 @@
-bmFtZTogTEFNUUNoYXQKb3B0aW9uczoKICBidW5kbGVJZFByZWZpeDoganAubWFuZ28KICBkZXBsb3ltZW50VGFyZ2V0OgogICAgaU9TOiAiMTguMCIKcGFja2FnZXM6CiAgTG9va0F0TXlRdWFudElua2xpbmc6CiAgICBwYXRoOiBWZW5kb3IvTG9va0F0TXlRdWFudElua2xpbmcKICBUb2tlbml6ZXJzUGtnOgogICAgdXJsOiBodHRwczovL2dpdGh1Yi5jb20vaHVnZ2luZ2ZhY2Uvc3dpZnQtdHJhbnNmb3JtZXJzCiAgICBmcm9tOiAiMS4wLjAiCnRhcmdldHM6CiAgTEFNUUNoYXQ6CiAgICB0eXBlOiBhcHBsaWNhdGlvbgogICAgcGxhdGZvcm06IGlPUwogICAgc291cmNlczoKICAgICAgLSBMQU1RQ2hhdAogICAgZGVwZW5kZW5jaWVzOgogICAgICAtIHBhY2thZ2U6IExvb2tBdE15UXVhbnRJbmtsaW5nCiAgICAgICAgcHJvZHVjdDogTG9va0F0TXlRdWFudElua2xpbmcKICAgICAgLSBwYWNrYWdlOiBUb2tlbml6ZXJzUGtnCiAgICAgICAgcHJvZHVjdDogVG9rZW5pemVycwogICAgc2V0dGluZ3M6CiAgICAgIGJhc2U6CiAgICAgICAgUFJPRFVDVF9CVU5ETEVfSURFTlRJRklFUjoganAubWFuZ28ubGFtcWNoYXQKICAgICAgICBNQVJLRVRJTkdfVkVSU0lPTjogIjAuMS4wIgogICAgICAgIENVUlJFTlRfUFJPSkVDVF9WRVJTSU9OOiAiMSIKICAgICAgICBTV0lGVF9WRVJTSU9OOiAiNS4wIgogICAgICAgIFRBUkdFVEVEX0RFVklDRV9GQU1JTFk6ICIxLDIiCiAgICAgICAgQ09ERV9TSUdOX0VOVElUTEVNRU5UUzogTEFNUUNoYXQvTEFNUUNoYXQuZW50aXRsZW1lbnRzCiAgICAgICAgSU5GT1BMSVNUX0tFWV9VSUxhdW5jaFN0b3J5Ym9hcmROYW1lOiAiIgogICAgICAgIElORk9QTElTVF9LRVlfVUlBcHBsaWNhdGlvblNjZW5lTWFuaWZlc3RfR2VuZXJhdGlvbjogdHJ1ZQogICAgICAgIElORk9QTElTVF9LRVlfVUlTdXBwb3J0ZWRJbnRlcmZhY2VPcmllbnRhdGlvbnM6IFVJSW50ZXJmYWNlT3JpZW50YXRpb25Qb3J0cmFpdCBVSUludGVyZmFjZU9yaWVudGF0aW9uTGFuZHNjYXBlTGVmdCBVSUludGVyZmFjZU9yaWVudGF0aW9uTGFuZHNjYXBlUmlnaHQKICAgICAgICBHRU5FUkFURV9JTkZPUExJU1RfRklMRTogdHJ1ZQogICAgZW50aXRsZW1lbnRzOgogICAgICBwYXRoOiBMQU1RQ2hhdC9MQU1RQ2hhdC5lbnRpdGxlbWVudHMKICAgICAgcHJvcGVydGllczoKICAgICAgICBjb20uYXBwbGUuZGV2ZWxvcGVyLmtlcm5lbC5pbmNyZWFzZWQtbWVtb3J5LWxpbWl0OiB0cnVlCiAgICAgICAgY29tLmFwcGxlLmRldmVsb3Blci5rZXJuZWwuZXh0ZW5kZWQtdmlydHVhbC1hZGRyZXNzaW5nOiB0cnVlCg==
+name: LAMQChat
+options:
+  bundleIdPrefix: jp.mango
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  LookAtMyQuantInkling:
+    path: Vendor/LookAtMyQuantInkling
+  TokenizersPkg:
+    url: https://github.com/huggingface/swift-transformers
+    from: "1.0.0"
+targets:
+  LAMQChat:
+    type: application
+    platform: iOS
+    sources:
+      - LAMQChat
+    dependencies:
+      - package: LookAtMyQuantInkling
+        product: LookAtMyQuantInkling
+      - package: TokenizersPkg
+        product: Tokenizers
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: jp.mango.lamqchat
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_ENTITLEMENTS: LAMQChat/LAMQChat.entitlements
+        INFOPLIST_KEY_UILaunchStoryboardName: ""
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        GENERATE_INFOPLIST_FILE: true
+    entitlements:
+      path: LAMQChat/LAMQChat.entitlements
+      properties:
+        com.apple.developer.kernel.increased-memory-limit: true
+        com.apple.developer.kernel.extended-virtual-addressing: true
