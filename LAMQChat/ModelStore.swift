@@ -342,7 +342,7 @@ private final class FileDownloader: NSObject, URLSessionDownloadDelegate, @unche
 
     func download(from url: URL) async throws {
         try await withTaskCancellationHandler {
-            try await withCheckedThrowingContinuation { continuation in
+            try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
                 lock.lock()
                 if isCancelled {
                     lock.unlock()
