@@ -5,20 +5,24 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
       - uses: actions/checkout@v4
       - name: Select Xcode
         run: |
           ls /Applications | grep -i xcode || true
-          sudo xcode-select -s /Applications/Xcode.app
+          LATEST=$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)
+          echo "Selecting $LATEST"
+          sudo xcode-select -s "$LATEST"
           xcodebuild -version
+          swift --version
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Generate project
         run: xcodegen generate
       - name: Build (generic iOS, no signing)
         run: |
+          set -o pipefail
           xcodebuild build \
             -project LAMQChat.xcodeproj \
             -scheme LAMQChat \
@@ -29,7 +33,7 @@ jobs:
       - name: Package .app
         if: success()
         run: |
-          APP=$(find build/DD/Build/Products -name "LAMQChat.app" -maxdepth 3 | head -1)
+          APP=$(find build/DD -name "LAMQChat.app" -type d | head -1)
           echo "APP=$APP"
           mkdir -p dist/Payload
           cp -r "$APP" dist/Payload/
