@@ -1,1 +1,55 @@
-Ly8gc3dpZnQtdG9vbHMtdmVyc2lvbjogNi4wCmltcG9ydCBQYWNrYWdlRGVzY3JpcHRpb24KCmxldCBwYWNrYWdlID0gUGFja2FnZSgKICAgIG5hbWU6ICJMb29rQXRNeVF1YW50SW5rbGluZyIsCiAgICBwbGF0Zm9ybXM6IFsKICAgICAgICAuaU9TKC52MTgpLAogICAgICAgIC5tYWNPUygudjE1KSwKICAgIF0sCiAgICBwcm9kdWN0czogWwogICAgICAgIC5saWJyYXJ5KAogICAgICAgICAgICBuYW1lOiAiTG9va0F0TXlRdWFudElua2xpbmciLAogICAgICAgICAgICB0YXJnZXRzOiBbIkxvb2tBdE15UXVhbnRJbmtsaW5nIl0KICAgICAgICApLAogICAgICAgIC5leGVjdXRhYmxlKAogICAgICAgICAgICBuYW1lOiAibGFtcS1pbmtsaW5nLXN3aWZ0IiwKICAgICAgICAgICAgdGFyZ2V0czogWyJsYW1xLWlua2xpbmctc3dpZnQiXQogICAgICAgICksCiAgICBdLAogICAgZGVwZW5kZW5jaWVzOiBbCiAgICAgICAgLnBhY2thZ2UodXJsOiAiaHR0cHM6Ly9naXRodWIuY29tL21sLWV4cGxvcmUvbWx4LXN3aWZ0IiwgZnJvbTogIjAuMzIuMCIpLAogICAgXSwKICAgIHRhcmdldHM6IFsKICAgICAgICAudGFyZ2V0KAogICAgICAgICAgICBuYW1lOiAiTG9va0F0TXlRdWFudElua2xpbmciLAogICAgICAgICAgICBkZXBlbmRlbmNpZXM6IFsKICAgICAgICAgICAgICAgIC5wcm9kdWN0KG5hbWU6ICJNTFgiLCBwYWNrYWdlOiAibWx4LXN3aWZ0IiksCiAgICAgICAgICAgICAgICAucHJvZHVjdChuYW1lOiAiTUxYTk4iLCBwYWNrYWdlOiAibWx4LXN3aWZ0IiksCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgIHN3aWZ0U2V0dGluZ3M6IFsKICAgICAgICAgICAgICAgIC5zd2lmdExhbmd1YWdlTW9kZSgudjUpLAogICAgICAgICAgICBdCiAgICAgICAgKSwKICAgICAgICAuZXhlY3V0YWJsZVRhcmdldCgKICAgICAgICAgICAgbmFtZTogImxhbXEtaW5rbGluZy1zd2lmdCIsCiAgICAgICAgICAgIGRlcGVuZGVuY2llczogWwogICAgICAgICAgICAgICAgIkxvb2tBdE15UXVhbnRJbmtsaW5nIiwKICAgICAgICAgICAgICAgIC5wcm9kdWN0KG5hbWU6ICJNTFgiLCBwYWNrYWdlOiAibWx4LXN3aWZ0IiksCiAgICAgICAgICAgIF0sCiAgICAgICAgICAgIHN3aWZ0U2V0dGluZ3M6IFsKICAgICAgICAgICAgICAgIC5zd2lmdExhbmd1YWdlTW9kZSgudjUpLAogICAgICAgICAgICBdCiAgICAgICAgKSwKICAgICAgICAudGVzdFRhcmdldCgKICAgICAgICAgICAgbmFtZTogIkxvb2tBdE15UXVhbnRJbmtsaW5nVGVzdHMiLAogICAgICAgICAgICBkZXBlbmRlbmNpZXM6IFsKICAgICAgICAgICAgICAgICJMb29rQXRNeVF1YW50SW5rbGluZyIsCiAgICAgICAgICAgICAgICAucHJvZHVjdChuYW1lOiAiTUxYIiwgcGFja2FnZTogIm1seC1zd2lmdCIpLAogICAgICAgICAgICBdLAogICAgICAgICAgICBzd2lmdFNldHRpbmdzOiBbCiAgICAgICAgICAgICAgICAuc3dpZnRMYW5ndWFnZU1vZGUoLnY1KSwKICAgICAgICAgICAgXQogICAgICAgICksCiAgICBdCikK
+// swift-tools-version: 6.0
+import PackageDescription
+
+let package = Package(
+    name: "LookAtMyQuantInkling",
+    platforms: [
+        .iOS(.v18),
+        .macOS(.v15),
+    ],
+    products: [
+        .library(
+            name: "LookAtMyQuantInkling",
+            targets: ["LookAtMyQuantInkling"]
+        ),
+        .executable(
+            name: "lamq-inkling-swift",
+            targets: ["lamq-inkling-swift"]
+        ),
+    ],
+    dependencies: [
+        .package(url: "https://github.com/ml-explore/mlx-swift", from: "0.32.0"),
+    ],
+    targets: [
+        .target(
+            name: "LookAtMyQuantInkling",
+            dependencies: [
+                .product(name: "MLX", package: "mlx-swift"),
+                .product(name: "MLXNN", package: "mlx-swift"),
+            ],
+            swiftSettings: [
+                .swiftLanguageMode(.v5),
+            ]
+        ),
+        .executableTarget(
+            name: "lamq-inkling-swift",
+            dependencies: [
+                "LookAtMyQuantInkling",
+                .product(name: "MLX", package: "mlx-swift"),
+            ],
+            swiftSettings: [
+                .swiftLanguageMode(.v5),
+            ]
+        ),
+        .testTarget(
+            name: "LookAtMyQuantInklingTests",
+            dependencies: [
+                "LookAtMyQuantInkling",
+                .product(name: "MLX", package: "mlx-swift"),
+            ],
+            swiftSettings: [
+                .swiftLanguageMode(.v5),
+            ]
+        ),
+    ]
+)
