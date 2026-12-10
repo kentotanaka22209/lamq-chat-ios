@@ -1,0 +1,49 @@
+name: Build iOS app (unsigned)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          ls /Applications | grep -i xcode || true
+          sudo xcode-select -s /Applications/Xcode.app
+          xcodebuild -version
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Build (generic iOS, no signing)
+        run: |
+          xcodebuild build \
+            -project LAMQChat.xcodeproj \
+            -scheme LAMQChat \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DD \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            | tee build.log | tail -40
+      - name: Package .app
+        if: success()
+        run: |
+          APP=$(find build/DD/Build/Products -name "LAMQChat.app" -maxdepth 3 | head -1)
+          echo "APP=$APP"
+          mkdir -p dist/Payload
+          cp -r "$APP" dist/Payload/
+          cd dist && zip -r LAMQChat-unsigned.ipa Payload
+          ls -la
+      - name: Upload artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: LAMQChat-unsigned-ipa
+          path: dist/LAMQChat-unsigned.ipa
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
