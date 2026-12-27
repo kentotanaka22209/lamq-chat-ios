@@ -1,0 +1,61 @@
+diff --git a/AltStore/Core/Extensions/UserDefaults+AltStore.swift b/AltStore/Core/Extensions/UserDefaults+AltStore.swift
+index 9c7201e..a7db5e8 100644
+--- a/AltStore/Core/Extensions/UserDefaults+AltStore.swift
++++ b/AltStore/Core/Extensions/UserDefaults+AltStore.swift
+@@ -526,7 +526,7 @@ public extension UserDefaults
+             #keyPath(UserDefaults.activeAppLimitIncludesExtensions): activeAppLimitIncludesExtensions,
+             
+             // still used on ios 15+
+-            #keyPath(UserDefaults.isAppLimitDisabled): false,
++            #keyPath(UserDefaults.isAppLimitDisabled): true,
+             #keyPath(UserDefaults.isCowExploitSupported): isMacDirtyCowSupported,
+             #keyPath(UserDefaults._preferredAppSorting): preferredAppSorting.rawValue,
+ 
+@@ -596,11 +596,15 @@ public extension UserDefaults
+         
+         UserDefaults.standard.register(defaults: defaults)
+         
+-        // MDC is unsupported and spareRestore is patched
+-        if !isMacDirtyCowSupported && ProcessInfo().sparseRestorePatched
++        // Patched: do not force-reset isAppLimitDisabled on newer iOS.
++        // One-time migration so existing installs (stored false) get the
++        // 3-app-limit deactivation disabled by default; the Settings toggle
++        // can still turn it back off afterwards.
++        if UserDefaults.standard.object(forKey: "isAppLimitDisabledPatchedMigration") == nil
+         {
+-            // Disable isAppLimitDisabled if running iOS version that doesn't support MacDirtyCow.
+-            UserDefaults.standard.isAppLimitDisabled = false
++            UserDefaults.standard.set(true, forKey: "isAppLimitDisabledPatchedMigration")
++            UserDefaults.standard.isAppLimitDisabled = true
++            UserDefaults.standard.activeAppsLimit = nil
+         }
+     }
+     
+diff --git a/AltStore/Settings/SettingsViewController.swift b/AltStore/Settings/SettingsViewController.swift
+index 6b7a4c2..4b84ded 100644
+--- a/AltStore/Settings/SettingsViewController.swift
++++ b/AltStore/Settings/SettingsViewController.swift
+@@ -49,10 +49,8 @@ extension SettingsViewController
+             var c: [AppRefreshRow] = [.backgroundRefresh, .noIdleTimeout, .addToSiri]
+ 
+             // conditional entries go at the last to preserve ordering
+-            if UserDefaults.standard.isCowExploitSupported || !ProcessInfo().sparseRestorePatched
+-            {
+-                c.append(.disableAppLimit)
+-            }
++            // Patched: always show the toggle (lara 3-app bypass makes it usable on iOS 27)
++            c.append(.disableAppLimit)
+             return c
+         }
+     }
+@@ -689,8 +687,8 @@ private extension SettingsViewController
+     }
+     
+     @IBAction func toggleDisableAppLimit(_ sender: UISwitch) {
+-        if UserDefaults.standard.isCowExploitSupported || !ProcessInfo().sparseRestorePatched {
+-            // accept state change only when valid
++        // Patched: accept the toggle on all iOS versions
++        if true {
+             UserDefaults.standard.isAppLimitDisabled = sender.isOn
+             
+             // TODO: Here we force reload the activeAppsLimit after detecting change in isAppLimitDisabled
