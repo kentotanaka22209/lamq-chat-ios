@@ -72,7 +72,6 @@ jobs:
           scheme: LiveContainer
           archive_path: archive
         run: |
-          sh .github/prepare_dependencies.sh
           xcodebuild archive -archivePath "$archive_path" -scheme "$scheme" -project LiveContainer.xcodeproj -sdk iphoneos -arch arm64 -configuration Release | xcpretty && exit ${PIPESTATUS[0]}
 
       - name: Combine LiveContainer+SideStore IPA
