@@ -1,0 +1,118 @@
+name: Build LiveContainer+SideStore (3-app-limit patch)
+
+on:
+  push:
+    branches: [sidestore-lc-patched-build]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  # Latest nightly inputs as of 2026-12-27 (pinned for reproducibility)
+  LIVECONTAINER_SHA: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1
+  # LiveContainer/SideStore "LiveContainerSupport" branch = the SideStore
+  # nightly that upstream LiveContainer+SideStore.ipa embeds
+  SIDESTORE_SHA: 6c257acf15ef95a47759aaf4ff73819d5305d03a
+
+jobs:
+  build:
+    runs-on: xcode-27
+    steps:
+      - name: Checkout patch repo
+        uses: actions/checkout@v4
+
+      - name: Setup Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: '27.2'
+
+      - name: Install tools
+        run: brew install ldid xcbeautify
+
+      - name: Clone SideStore (LiveContainer nightly branch)
+        run: |
+          git clone https://github.com/LiveContainer/SideStore.git sidestore
+          cd sidestore
+          git checkout "$SIDESTORE_SHA"
+          git submodule update --init --recursive
+          git apply ../sidestore-lc-patched/patches/disable-3app-limit.patch
+          git diff --stat
+
+      - name: Stamp SideStore nightly version
+        run: |
+          cd sidestore
+          VERSION="0.7.0-$(date -u +%Y%m%d).${{ github.run_number }}+6c257ac-patched"
+          sed -E -i '' "s/^MARKETING_VERSION = .*/MARKETING_VERSION = $VERSION/" Build.xcconfig
+          grep MARKETING_VERSION Build.xcconfig
+          echo "SIDESTORE_VERSION=$VERSION" >> "$GITHUB_ENV"
+
+      - name: Build SideStore IPA
+        run: |
+          cd sidestore
+          rm -rf AltStore/Resources/Icons.xcassets/Modern/*
+          set -o pipefail
+          NSUnbufferedIO=YES make -B build 2>&1 | xcbeautify --renderer github-actions
+          make fakesign
+          make ipa
+          ls -lh SideStore.ipa
+          cp SideStore.ipa "$GITHUB_WORKSPACE/SideStore-patched.ipa"
+
+      - name: Clone LiveContainer (latest main)
+        run: |
+          git clone https://github.com/LiveContainer/LiveContainer.git livecontainer
+          cd livecontainer
+          git checkout "$LIVECONTAINER_SHA"
+          git submodule update --init --recursive
+          git log -1 --oneline
+
+      - name: Build LiveContainer archive
+        working-directory: livecontainer
+        env:
+          scheme: LiveContainer
+          archive_path: archive
+        run: |
+          sh .github/prepare_dependencies.sh
+          xcodebuild archive -archivePath "$archive_path" -scheme "$scheme" -project LiveContainer.xcodeproj -sdk iphoneos -arch arm64 -configuration Release | xcpretty && exit ${PIPESTATUS[0]}
+
+      - name: Combine LiveContainer+SideStore IPA
+        working-directory: livecontainer
+        env:
+          scheme: LiveContainer
+          archive_path: archive
+        run: |
+          cp "$GITHUB_WORKSPACE/SideStore-patched.ipa" ./SideStore.ipa
+          sh "$GITHUB_WORKSPACE/sidestore-lc-patched/scripts/combine.sh"
+          ls -lh LiveContainer.ipa "LiveContainer+SideStore.ipa"
+          cp "LiveContainer+SideStore.ipa" "$GITHUB_WORKSPACE/LiveContainer+SideStore-patched.ipa"
+          cp LiveContainer.ipa "$GITHUB_WORKSPACE/LiveContainer.ipa"
+          cd "$GITHUB_WORKSPACE"
+          shasum -a 256 "LiveContainer+SideStore-patched.ipa" SideStore-patched.ipa LiveContainer.ipa | tee SHA256SUMS.txt
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: LiveContainer+SideStore-patched
+          path: |
+            LiveContainer+SideStore-patched.ipa
+            SideStore-patched.ipa
+            LiveContainer.ipa
+            SHA256SUMS.txt
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: sidestore-lc-patched-nightly
+          name: LiveContainer+SideStore patched nightly
+          body: |
+            LiveContainer (main @ ${{ env.LIVECONTAINER_SHA }}) + SideStore nightly
+            (LiveContainer/SideStore LiveContainerSupport @ ${{ env.SIDESTORE_SHA }},
+            version ${{ env.SIDESTORE_VERSION }}) with the 3-app-limit
+            deactivation disabled by default (Settings toggle still available).
+
+            Unsigned IPA: re-sign with your own Apple ID (e.g. overwrite-install
+            over the existing LiveContainer+SideStore with the same Apple ID).
+          files: |
+            LiveContainer+SideStore-patched.ipa
+            SideStore-patched.ipa
+            SHA256SUMS.txt
