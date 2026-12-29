@@ -38,3 +38,15 @@ builds LiveContainer, then combines them with upstream's `build_github.sh`
 Output: unsigned `LiveContainer+SideStore-patched.ipa` (same bundle ID /
 structure as upstream, so it can overwrite-install with the same Apple ID),
 published to the `patched-nightly` release.
+
+## Sign-in fix (-20970)
+
+Since 2026-12-25 Apple's GrandSlam endpoint requires client app identity
+headers on the first auth request; without them sign-in fails with -20970
+before the password is even checked. The patch therefore also includes the
+fix from SideStore/SideSign PR #15 by yololippy
+(https://github.com/SideStore/SideSign/pull/15), applied to the SideSign
+submodule (`Dependencies/SideSign/...` paths in the same patch file): it adds
+`X-Apple-I-Client-Bundle-Id` and `X-Apple-Client-App-Name` headers in
+`SideSignHeaders.GrandSlam` / `DeveloperPortal.sendAuthenticationRequest`.
+Credit to yololippy for the fix.
