@@ -62,7 +62,7 @@ index 6b7a4c2..4b84ded 100644
 diff --git a/Makefile b/Makefile
 --- a/Makefile
 +++ b/Makefile
-@@ -192,6 +192,7 @@ endif
+@@ -192,5 +192,6 @@ endif
  build:
  	@echo ">>>>>>>>> BUILD_CONFIG is set to '$(BUILD_CONFIG)', Building for $(BUILD_CONFIG) mode! <<<<<<<<<<"
  	@echo ""
