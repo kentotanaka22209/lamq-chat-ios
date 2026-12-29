@@ -50,3 +50,6 @@ submodule (`Dependencies/SideSign/...` paths in the same patch file): it adds
 `X-Apple-I-Client-Bundle-Id` and `X-Apple-Client-App-Name` headers in
 `SideSignHeaders.GrandSlam` / `DeveloperPortal.sendAuthenticationRequest`.
 Credit to yololippy for the fix.
+(Applied via `scripts/apply_sidesign_fix.py`, run from the SideStore
+Makefile build target, because `git apply` in the superproject cannot patch
+files inside a submodule.)

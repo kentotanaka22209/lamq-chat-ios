@@ -59,99 +59,13 @@ index 6b7a4c2..4b84ded 100644
              UserDefaults.standard.isAppLimitDisabled = sender.isOn
              
              // TODO: Here we force reload the activeAppsLimit after detecting change in isAppLimitDisabled
-diff --git a/Dependencies/SideSign/Sources/Constants.swift b/Dependencies/SideSign/Sources/Constants.swift
-index 53d3070..d7d59d8 100644
---- a/Dependencies/SideSign/Sources/Constants.swift
-+++ b/Dependencies/SideSign/Sources/Constants.swift
-@@ -16,6 +16,8 @@ public enum Constants {
-         public static let headerVersion  = "1.0.1"
-         public static let authApp        = "com.apple.gs.xcode.auth"
-         public static let userAgent      = "AuthKit/1 (Macintosh; OS X 26.6) (com.apple.dt.Xcode/26.0)"
-+        public static let clientBundleID = "com.SideStore.SideStore"
-+        public static let clientAppName  = "SideStore"
-     }
- 
-     // https://idmsa.apple.com/appleauth/auth/devices
-diff --git a/Dependencies/SideSign/Sources/DeveloperPortal/Authentication.swift b/Dependencies/SideSign/Sources/DeveloperPortal/Authentication.swift
-index 0b8e0f2..5ea026a 100644
---- a/Dependencies/SideSign/Sources/DeveloperPortal/Authentication.swift
-+++ b/Dependencies/SideSign/Sources/DeveloperPortal/Authentication.swift
-@@ -302,7 +302,7 @@ public extension DeveloperPortal {
-         return AuthSession(account: account, session: session)
-     }
- 
--    func sendAuthenticationRequest(parameters requestParameters: [String: any Sendable], anisetteData: AnisetteData) async throws -> [String: any Sendable] {
-+    func makeAuthenticationRequest(parameters requestParameters: [String: any Sendable], anisetteData: AnisetteData) throws -> URLRequest {
-         let requestURL = Constants.URLs.grandSlamAuth
-         let h = customHeaders
- 
-@@ -317,14 +317,25 @@ public extension DeveloperPortal {
-         request.httpMethod = "POST"
-         request.httpBody = plistData
- 
--        let headers: [String: String] = [
-+        var headers: [String: String] = [
-             "Content-Type": "text/x-xml-plist",
-             "X-MMe-Client-Info": anisetteData.clientInfo,
-             "Accept": "*/*",
-             "User-Agent": h.grandSlam.userAgent,
-             "Connection": "close"
-         ]
-+        if !h.grandSlam.clientBundleID.isEmpty {
-+            headers["X-Apple-I-Client-Bundle-Id"] = h.grandSlam.clientBundleID
-+        }
-+        if !h.grandSlam.clientAppName.isEmpty {
-+            headers["X-Apple-Client-App-Name"] = h.grandSlam.clientAppName
-+        }
-         headers.forEach { request.setValue($1, forHTTPHeaderField: $0) }
-+        return request
-+    }
-+
-+    func sendAuthenticationRequest(parameters requestParameters: [String: any Sendable], anisetteData: AnisetteData) async throws -> [String: any Sendable] {
-+        let request = try makeAuthenticationRequest(parameters: requestParameters, anisetteData: anisetteData)
- 
-         if let allHeaders = request.allHTTPHeaderFields {
-             verboseLog("[SideSign] sendAuthenticationRequest HTTP headers: \(prettyJSONString(from: sanitizeHeadersForLogging(allHeaders)))")
-diff --git a/Dependencies/SideSign/Sources/SideSignHeaders.swift b/Dependencies/SideSign/Sources/SideSignHeaders.swift
-index e4ae152..c1dea81 100644
---- a/Dependencies/SideSign/Sources/SideSignHeaders.swift
-+++ b/Dependencies/SideSign/Sources/SideSignHeaders.swift
-@@ -28,17 +28,37 @@ public struct SideSignHeaders: Codable, Sendable, Equatable {
-         public var headerVersion: String
-         public var authApp: String
-         public var userAgent: String
-+        public var clientBundleID: String
-+        public var clientAppName: String
- 
-         public init(
-             service: String = Constants.GrandSlam.service,
-             headerVersion: String = Constants.GrandSlam.headerVersion,
-             authApp: String = Constants.GrandSlam.authApp,
--            userAgent: String = Constants.GrandSlam.userAgent
-+            userAgent: String = Constants.GrandSlam.userAgent,
-+            clientBundleID: String = Constants.GrandSlam.clientBundleID,
-+            clientAppName: String = Constants.GrandSlam.clientAppName
-         ) {
-             self.service = service
-             self.headerVersion = headerVersion
-             self.authApp = authApp
-             self.userAgent = userAgent
-+            self.clientBundleID = clientBundleID
-+            self.clientAppName = clientAppName
-+        }
-+
-+        private enum CodingKeys: String, CodingKey {
-+            case service, headerVersion, authApp, userAgent, clientBundleID, clientAppName
-+        }
-+
-+        public init(from decoder: Decoder) throws {
-+            let container = try decoder.container(keyedBy: CodingKeys.self)
-+            self.service = try container.decodeIfPresent(String.self, forKey: .service) ?? Constants.GrandSlam.service
-+            self.headerVersion = try container.decodeIfPresent(String.self, forKey: .headerVersion) ?? Constants.GrandSlam.headerVersion
-+            self.authApp = try container.decodeIfPresent(String.self, forKey: .authApp) ?? Constants.GrandSlam.authApp
-+            self.userAgent = try container.decodeIfPresent(String.self, forKey: .userAgent) ?? Constants.GrandSlam.userAgent
-+            self.clientBundleID = try container.decodeIfPresent(String.self, forKey: .clientBundleID) ?? Constants.GrandSlam.clientBundleID
-+            self.clientAppName = try container.decodeIfPresent(String.self, forKey: .clientAppName) ?? Constants.GrandSlam.clientAppName
-         }
-     }
- 
+diff --git a/Makefile b/Makefile
+--- a/Makefile
++++ b/Makefile
+@@ -192,6 +192,7 @@ endif
+ build:
+ 	@echo ">>>>>>>>> BUILD_CONFIG is set to '$(BUILD_CONFIG)', Building for $(BUILD_CONFIG) mode! <<<<<<<<<<"
+ 	@echo ""
++	@python3 ../sidestore-lc-patched/scripts/apply_sidesign_fix.py
+ 	@xcodebuild archive -archivePath ./SideStore \
+ 		$(COMMON_BUILD_SETTINGS)
