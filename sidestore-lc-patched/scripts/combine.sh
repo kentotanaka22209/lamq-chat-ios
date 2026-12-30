@@ -72,5 +72,12 @@ find payloadlc/Payload -type d -name "_CodeSignature" -exec rm -r {} +
 
 ldid -S.github/sidelc/LiveWidgetExtension_adhoc.xml ./Payload/LiveContainer.app/PlugIns/LiveWidgetExtension.appex/LiveWidgetExtension
 
+# stamp a monotonically increasing build version so SideStore's AltSource
+# update check can tell builds apart (apps.json is updated per release)
+LC_VERSION=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ./Payload/LiveContainer.app/Info.plist)
+LC_STAMPED_VERSION="$LC_VERSION.$(date -u +%Y%m%d).${GITHUB_RUN_NUMBER:-0}"
+/usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $LC_STAMPED_VERSION" ./Payload/LiveContainer.app/Info.plist
+echo "LiveContainer version stamped: $LC_VERSION -> $LC_STAMPED_VERSION"
+
 # package
 zip -r "$scheme+SideStore.ipa" "Payload" -x "._*" -x ".DS_Store" -x "__MACOSX"
