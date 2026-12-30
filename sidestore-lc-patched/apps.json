@@ -11,16 +11,16 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team (patched build)",
       "subtitle": "Run iOS apps without actually installing them!",
-      "version": "3.8.18.20261230.14",
-      "versionDate": "2026-12-30T05:11:46Z",
+      "version": "3.8.180015",
+      "versionDate": "2026-12-30T05:32:08Z",
       "versionDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
       "downloadURL": "https://github.com/kentotanaka22209/lamq-chat-ios/releases/download/sidestore-lc-patched-nightly/LiveContainer+SideStore-patched.ipa",
       "localizedDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
       "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
       "tintColor": "#0784FC",
       "category": "utilities",
-      "size": 22121233,
-      "sha256": "b244510d929f89fafc86532b155050063dde4aeb12882bf49e6459480aa3b455",
+      "size": 22121211,
+      "sha256": "8a7caa588db5cd52bc572843f716907c58bc56628383b2779739a610da18b3ca",
       "screenshotURLs": [
         "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
       ],
@@ -35,12 +35,12 @@
       },
       "versions": [
         {
-          "version": "3.8.18.20261230.14",
-          "date": "2026-12-30T05:11:46Z",
+          "version": "3.8.180015",
+          "date": "2026-12-30T05:32:08Z",
           "localizedDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
           "downloadURL": "https://github.com/kentotanaka22209/lamq-chat-ios/releases/download/sidestore-lc-patched-nightly/LiveContainer+SideStore-patched.ipa",
-          "size": 22121233,
-          "sha256": "b244510d929f89fafc86532b155050063dde4aeb12882bf49e6459480aa3b455"
+          "size": 22121211,
+          "sha256": "8a7caa588db5cd52bc572843f716907c58bc56628383b2779739a610da18b3ca"
         }
       ]
     }
