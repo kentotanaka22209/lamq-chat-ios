@@ -1,0 +1,49 @@
+{
+  "name": "LiveContainer+SideStore Patched",
+  "identifier": "com.kentotanaka22209.lc-sidestore-patched.source",
+  "sourceURL": "https://raw.githubusercontent.com/kentotanaka22209/lamq-chat-ios/main/sidestore-lc-patched/apps.json",
+  "subtitle": "Patched LiveContainer+SideStore builds",
+  "description": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
+  "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team (patched build)",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "version": "3.8.18.20261230.14",
+      "versionDate": "2026-12-30T05:11:46Z",
+      "versionDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
+      "downloadURL": "https://github.com/kentotanaka22209/lamq-chat-ios/releases/download/sidestore-lc-patched-nightly/LiveContainer+SideStore-patched.ipa",
+      "localizedDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "tintColor": "#0784FC",
+      "category": "utilities",
+      "size": 22121233,
+      "sha256": "b244510d929f89fafc86532b155050063dde4aeb12882bf49e6459480aa3b455",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "3.8.18.20261230.14",
+          "date": "2026-12-30T05:11:46Z",
+          "localizedDescription": "LiveContainer+SideStore patched build: 3-app-limit deactivation disabled by default, -20970 sign-in fix included via upstream SideStore 41ced8c.",
+          "downloadURL": "https://github.com/kentotanaka22209/lamq-chat-ios/releases/download/sidestore-lc-patched-nightly/LiveContainer+SideStore-patched.ipa",
+          "size": 22121233,
+          "sha256": "b244510d929f89fafc86532b155050063dde4aeb12882bf49e6459480aa3b455"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
