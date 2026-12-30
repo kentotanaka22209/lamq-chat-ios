@@ -72,11 +72,20 @@ find payloadlc/Payload -type d -name "_CodeSignature" -exec rm -r {} +
 
 ldid -S.github/sidelc/LiveWidgetExtension_adhoc.xml ./Payload/LiveContainer.app/PlugIns/LiveWidgetExtension.appex/LiveWidgetExtension
 
-# stamp a monotonically increasing build version so SideStore's AltSource
-# update check can tell builds apart (apps.json is updated per release)
+# Stamp a monotonically increasing build version so SideStore's AltSource
+# update check can tell builds apart (apps.json is updated per release).
+# CFBundleShortVersionString must be up to 3 period-separated integers;
+# a 4-component stamp (3.8.18.20261230.14) made iOS refuse the staged
+# update install. Encode the run number into the patch component instead:
+# 3.8.18 + run 15 -> 3.8.180015 (valid, > 3.8.18, grows every build).
 LC_VERSION=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ./Payload/LiveContainer.app/Info.plist)
-LC_STAMPED_VERSION="$LC_VERSION.$(date -u +%Y%m%d).${GITHUB_RUN_NUMBER:-0}"
+LC_MAJOR=$(echo "$LC_VERSION" | cut -d. -f1)
+LC_MINOR=$(echo "$LC_VERSION" | cut -d. -f2)
+LC_PATCH=$(echo "$LC_VERSION" | cut -d. -f3)
+LC_PATCH=${LC_PATCH:-0}
+LC_STAMPED_VERSION="$LC_MAJOR.$LC_MINOR.$((LC_PATCH * 10000 + ${GITHUB_RUN_NUMBER:-0}))"
 /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString $LC_STAMPED_VERSION" ./Payload/LiveContainer.app/Info.plist
+/usr/libexec/PlistBuddy -c "Set :CFBundleVersion $LC_STAMPED_VERSION" ./Payload/LiveContainer.app/Info.plist
 echo "LiveContainer version stamped: $LC_VERSION -> $LC_STAMPED_VERSION"
 
 # package
