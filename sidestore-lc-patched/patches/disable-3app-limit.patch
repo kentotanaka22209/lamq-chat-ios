@@ -1,8 +1,7 @@
 diff --git a/AltStore/Core/Extensions/UserDefaults+AltStore.swift b/AltStore/Core/Extensions/UserDefaults+AltStore.swift
-index 9c7201e..a7db5e8 100644
 --- a/AltStore/Core/Extensions/UserDefaults+AltStore.swift
 +++ b/AltStore/Core/Extensions/UserDefaults+AltStore.swift
-@@ -526,7 +526,7 @@ public extension UserDefaults
+@@ -535,7 +535,7 @@
              #keyPath(UserDefaults.activeAppLimitIncludesExtensions): activeAppLimitIncludesExtensions,
              
              // still used on ios 15+
@@ -11,7 +10,7 @@ index 9c7201e..a7db5e8 100644
              #keyPath(UserDefaults.isCowExploitSupported): isMacDirtyCowSupported,
              #keyPath(UserDefaults._preferredAppSorting): preferredAppSorting.rawValue,
  
-@@ -596,11 +596,15 @@ public extension UserDefaults
+@@ -605,11 +605,15 @@
          
          UserDefaults.standard.register(defaults: defaults)
          
@@ -32,13 +31,13 @@ index 9c7201e..a7db5e8 100644
      }
      
 diff --git a/AltStore/Settings/SettingsViewController.swift b/AltStore/Settings/SettingsViewController.swift
-index 6b7a4c2..4b84ded 100644
 --- a/AltStore/Settings/SettingsViewController.swift
 +++ b/AltStore/Settings/SettingsViewController.swift
-@@ -49,10 +49,8 @@ extension SettingsViewController
+@@ -48,11 +48,8 @@
+         static var allCases: [AppRefreshRow] {
              var c: [AppRefreshRow] = [.backgroundRefresh, .noIdleTimeout, .addToSiri]
  
-             // conditional entries go at the last to preserve ordering
+-            // conditional entries go at the last to preserve ordering
 -            if UserDefaults.standard.isCowExploitSupported || !ProcessInfo().sparseRestorePatched
 -            {
 -                c.append(.disableAppLimit)
@@ -48,7 +47,7 @@ index 6b7a4c2..4b84ded 100644
              return c
          }
      }
-@@ -689,8 +687,8 @@ private extension SettingsViewController
+@@ -781,8 +778,8 @@
      }
      
      @IBAction func toggleDisableAppLimit(_ sender: UISwitch) {
@@ -62,10 +61,11 @@ index 6b7a4c2..4b84ded 100644
 diff --git a/Makefile b/Makefile
 --- a/Makefile
 +++ b/Makefile
-@@ -192,5 +192,6 @@ endif
+@@ -194,6 +194,7 @@
  build:
  	@echo ">>>>>>>>> BUILD_CONFIG is set to '$(BUILD_CONFIG)', Building for $(BUILD_CONFIG) mode! <<<<<<<<<<"
  	@echo ""
 +	@python3 ../sidestore-lc-patched/scripts/apply_sidesign_fix.py
  	@xcodebuild archive -archivePath ./SideStore \
- 		$(COMMON_BUILD_SETTINGS)
+ 		$(COMMON_BUILD_SETTINGS) $(XCODEBUILD_FLAGS)
+ 
