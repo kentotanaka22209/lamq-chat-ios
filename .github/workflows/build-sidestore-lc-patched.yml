@@ -13,7 +13,7 @@ env:
   LIVECONTAINER_SHA: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1
   # LiveContainer/SideStore "LiveContainerSupport" branch = the SideStore
   # nightly that upstream LiveContainer+SideStore.ipa embeds
-  SIDESTORE_SHA: 6c257acf15ef95a47759aaf4ff73819d5305d03a
+  SIDESTORE_SHA: 41ced8cb3cad5d4499017b536a99a86bd9a80a9b
 
 jobs:
   build:
@@ -42,7 +42,7 @@ jobs:
       - name: Stamp SideStore nightly version
         run: |
           cd sidestore
-          VERSION="0.7.0-$(date -u +%Y%m%d).${{ github.run_number }}+6c257ac-patched"
+          VERSION="0.7.0-$(date -u +%Y%m%d).${{ github.run_number }}+41ced8c-patched"
           sed -E -i '' "s/^MARKETING_VERSION = .*/MARKETING_VERSION = $VERSION/" Build.xcconfig
           grep MARKETING_VERSION Build.xcconfig
           echo "SIDESTORE_VERSION=$VERSION" >> "$GITHUB_ENV"
